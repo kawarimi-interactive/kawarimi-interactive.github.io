@@ -10,5 +10,3 @@ The Kawarimi Interactive studio site (made by Causality), served by GitHub Pages
 - The folder names match the old addresses, so https://causalityviolation.github.io/X/ became https://kawarimi-interactive.github.io/X/
 - `app-ads.txt` must stay at the root (AdMob reads it from the developer website listed on Google Play)
 - `.nojekyll`: the site is plain HTML, served as is
-
-The old addresses under causalityviolation.github.io (the old studio repo and the FarmCap, FarmCapPrivacy, FarmCapTerms and StarfurrowPrivacy repos) redirect here. Their privacy and terms pages stay full copies until every app and store listing points to the new address; keep them in step when a policy changes.

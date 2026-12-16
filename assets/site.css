@@ -112,3 +112,7 @@ html.lb-open{overflow:hidden}
 /* a section with one card (Apps) keeps the cards the same size as the two-card Games row */
 .games.single{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:621px){.games.single{grid-template-columns:1fr}}
+.follow{display:flex;flex-wrap:wrap;align-items:center;justify-content:inherit;gap:8px 10px;margin-top:14px!important}
+.follow .pill{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;line-height:1}
+.follow .pill:hover{border-color:currentColor}
+.follow .ig svg{color:#D62976}.follow .bs svg{color:#1185FE}.follow .yt svg{color:#FF0000}

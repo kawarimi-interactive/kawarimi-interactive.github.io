@@ -170,3 +170,7 @@ footer a { color: var(--gold); }
   .facts > div { display: grid; grid-template-columns: 9.5em 1fr; gap: 16px; }
   .facts dt { margin: 0; padding-top: 3px; }
 }
+.social{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 16px}
+.social a{display:inline-flex;align-items:center;gap:6px;font-weight:700}
+.social svg{flex:none}
+@media (max-width:600px){.social .lbl{flex-basis:100%;text-align:center}}

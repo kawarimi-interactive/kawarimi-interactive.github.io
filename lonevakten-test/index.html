@@ -103,7 +103,7 @@ nav{position:static;margin-left:auto;height:auto;padding:0;border:0;background:n
   <div class="head"><div><h1 id="ftitle"></h1><small id="fsub"></small></div></div>
   <form id="form" novalidate style="display:grid;gap:24px">
     <div><label for="f-date-b">Datum</label><button type="button" class="pick" id="f-date-b" data-pick="f-date" aria-haspopup="dialog"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></button><input id="f-date" hidden><p class="s" id="f-day" style="margin-top:8px"></p></div>
-    <div><label for="f-kind-b">Arbete eller frånvaro</label><button type="button" class="pick" id="f-kind-b" data-pick="f-kind" aria-haspopup="dialog"><span></span><svg viewBox="0 0 24 24" aria-hidden="true" style="width:20px;height:20px"><path d="M6 9.500l6 6 6-6"/></svg></button><select id="f-kind" hidden><option value="">Arbete</option><option value="sick">Sjuk</option><option value="vab">VAB, vård av sjukt barn</option><option value="holiday">Semester eller annan ledighet med lön</option><option value="unpaid">Ledig utan lön</option></select><p class="s" id="k-txt" style="margin-top:8px">Skriv tiderna du skulle ha jobbat. Gick du hem under dagen delar du upp passet i två.</p></div>
+    <div><label for="f-kind-b">Arbete eller frånvaro</label><button type="button" class="pick" id="f-kind-b" data-pick="f-kind" aria-haspopup="dialog"><span></span><svg viewBox="0 0 24 24" aria-hidden="true" style="width:20px;height:20px"><path d="M6 9.500l6 6 6-6"/></svg></button><select id="f-kind" hidden><option value="">Arbete</option><option value="sick">Sjuk</option><option value="vab">VAB, vård av sjukt barn</option><option value="holiday">Semester eller annan ledighet med lön</option><option value="unpaid">Ledig utan lön</option></select><p class="s" id="k-txt" style="margin-top:8px">Ange tiderna du skulle ha arbetat. Om du gick hem under dagen delar du upp passet i två.</p></div>
     <div class="row"><div><label for="f-start">Börjar</label><input id="f-start" inputmode="numeric" autocomplete="off" placeholder="14.00" enterkeyhint="next"></div><div><label for="f-end">Slutar</label><input id="f-end" inputmode="numeric" autocomplete="off" placeholder="21.00" enterkeyhint="done"></div></div>
     <div class="split" style="align-items:center"><div>Rast<br><small>Obetald</small></div><div style="display:flex;align-items:center;gap:8px;flex:none"><button type="button" class="ic" id="b-less" aria-label="Kortare rast"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button><b id="b-val" aria-live="polite" style="width:64px;text-align:center"></b><button type="button" class="ic" id="b-more" aria-label="Längre rast"><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></button></div></div>
     <div id="b-when"><label for="f-break">Rasten började (valfritt)</label><input id="f-break" inputmode="numeric" autocomplete="off" placeholder="17.30"></div>
@@ -141,10 +141,10 @@ nav{position:static;margin-left:auto;height:auto;padding:0;border:0;background:n
 </main>
 
 <aside class="info" id="info">
-  <div><h2>Så räknas OB</h2><p class="s">OB är ett tillägg för dig som arbetar på kvällar, nätter och helger. Det är inte samma sak som övertid.</p></div>
+  <div><h2>Så räknas OB</h2><p class="s" style="margin-top:4px">OB är ett tillägg för dig som arbetar på kvällar, nätter och helger. Det är inte samma sak som övertid.</p></div>
   <div id="rules"></div>
-  <a class="w-rules" id="w-rules" href="ob-handels.html" data-handels-butik="ob-handels.html" data-hrf-visita="ob-restaurang.html" data-kommunal-ab="ob-kommunal.html">Alla tider och helgdagar<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><p class="s web">Dina pass sparas bara i den här webbläsaren och skickas aldrig till oss.</p><p class="s app-only">Dina pass sparas bara på din telefon, och i telefonens egen säkerhetskopia om du har den på. Vi ser dem aldrig.</p>
-  <p class="xs">Uppskattning, inte juridisk rådgivning. Skatten är preliminär och följer Skatteverkets tabeller. Övertid, mertid och lokala avtal ingår inte. Lönevakten är inte kopplad till något fackförbund eller någon arbetsgivare.</p>
+  <a class="w-rules" id="w-rules" href="ob-handels.html" data-handels-butik="ob-handels.html" data-hrf-visita="ob-restaurang.html" data-kommunal-ab="ob-kommunal.html">Alla tider och helgdagar<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><p class="s web">Dina pass sparas bara i den här webbläsaren och skickas aldrig till oss.</p><p class="s app-only">Dina pass sparas bara på din telefon, och i telefonens egen säkerhetskopia om den är påslagen. De skickas aldrig till oss.</p>
+  <p class="xs">Beloppen är en uppskattning och ska inte ses som juridisk rådgivning. Skatten är preliminär och följer Skatteverkets tabeller. Övertid, mertid och lokala avtal räknas inte med. Lönevakten är inte kopplad till något fackförbund eller någon arbetsgivare.</p>
   <div id="more" class="web" style="display:flex;flex-wrap:wrap;gap:0 24px"><a class="link web" href="mailto:dev.causality@gmail.com?subject=L%C3%B6nevakten%3A%20s%C3%A4g%20till%20n%C3%A4r%20appen%20finns&body=Hej!%20H%C3%B6r%20av%20er%20n%C3%A4r%20L%C3%B6nevakten%20finns%20som%20app%20f%C3%B6r%20Android.">Vill du ha Lönevakten som app?</a><a class="link" href="mailto:dev.causality@gmail.com?subject=L%C3%B6nevakten%20f%C3%B6r%20arbetsgivare&body=Hej!%20Vi%20%C3%A4r%20en%20arbetsgivare%20och%20vill%20veta%20mer.%20Vi%20har%20ungef%C3%A4r%20...%20anst%C3%A4llda%20och%20f%C3%B6ljer%20avtalet%20...">Är du arbetsgivare?</a></div>
 </aside>
 </div>
@@ -162,7 +162,7 @@ nav{position:static;margin-left:auto;height:auto;padding:0;border:0;background:n
 html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}body{padding-bottom:0}#gear,#gear[hidden],.w-home,header .w-menu,.w-ticks,#more,#info>.xs{display:none!important}
 body[data-view=start]:has(#demo:not([hidden])) .w-home,.w-all .w-home{display:block!important}body[data-view=start]:has(#demo:not([hidden])) .w-ticks{display:grid!important}body[data-view=start] #info{display:none!important}.w-ticks{margin-top:24px!important;gap:12px;font-size:17px;line-height:24px}
 #v-start h1+p{text-wrap:balance}header .w-theme{margin:0 -12px 0 0}.w-sec p{margin:0}.w-edit{border:0;background:none;padding:12px 0;margin:-12px 0;font-size:15px;line-height:20px;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-#info h2{margin-bottom:8px}#info{gap:0}#rules{margin:20px 0 24px}.w-rules{display:flex;align-items:center;gap:4px;min-height:44px;font-weight:600;text-decoration:none;width:max-content}.w-rules:hover{text-decoration:underline}.w-rules svg{width:20px;height:20px}#info>.s{margin-top:8px}
+#info h2{margin-bottom:4px}#info{gap:0}#rules{margin:20px 0 24px}.w-rules{display:flex;align-items:center;gap:4px;min-height:44px;font-weight:600;text-decoration:none;width:max-content}.w-rules:hover{text-decoration:underline}.w-rules svg{width:20px;height:20px}#info>.s{margin-top:8px}
 @media(max-width:999px){header{max-width:none;min-height:64px;padding:0 max(16px,calc((100% - 640px)/2));background:var(--nav);border-bottom:1px solid var(--line);font-size:20px;gap:12px}header>svg{width:28px;height:28px}header .w-theme{margin-left:auto}.view{padding-top:24px}#info{padding:8px 16px 40px}body:has(#demo[hidden]) .w-foot{padding-bottom:calc(104px + var(--bot))}body[data-view=start]:has(#demo:not([hidden])) .app{min-height:0}body[data-view=start]:has(#demo:not([hidden])) .view{padding-block:32px 48px}}
 @media(min-width:1000px){header{gap:8px}header>svg{margin-right:4px}.w-sec{scroll-margin-top:72px}.w-steps .pic{height:320px}.wrap{padding:40px 32px 72px}
 #info{margin-top:56px;padding:48px 0 0;grid-template-rows:auto auto 1fr;gap:0 64px}#rules{margin:-8px 0 0;grid-area:1/2/4/3}.w-rules{margin-top:12px}#info>.s{margin-top:12px}
@@ -193,7 +193,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
 "use strict";
 (() => {
   // <define:__BUILD__>
-  var define_BUILD_default = { mode: "web", version: "0.2.5", code: 7 };
+  var define_BUILD_default = { mode: "web", version: "0.2.6", code: 8 };
 
   // src/holidays.ts
   var day = (y, m, d) => Math.round(Date.UTC(y, m - 1, d) / 864e5);
@@ -638,7 +638,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     }
     if (o.remind.pay) for (let i = 0; i < 7; i++) {
       const n = m0 + i, yy = y + Math.floor(n / 12), mm = n % 12 + 1, t = at2(payday(yy, mm, o.remind.pay), 600), b = mm === 1 ? 12 : mm - 1;
-      if (t > o.now) out.push({ id: 10 + i, at: t, title: "Har lönen kommit?", body: `Skriv av lönebeskedet, så ser du om allt för ${MONTHS[b - 1]} är med.`, go: "lonebesked", month: `${mm === 1 ? yy - 1 : yy}-${String(b).padStart(2, "0")}` });
+      if (t > o.now) out.push({ id: 10 + i, at: t, title: "Har lönen kommit?", body: `Fyll i beloppen från lönebeskedet, så ser du om allt för ${MONTHS[b - 1]} är med.`, go: "lonebesked", month: `${mm === 1 ? yy - 1 : yy}-${String(b).padStart(2, "0")}` });
     }
     if (o.remind.shift) {
       const min2 = (t) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3)), l = [];
@@ -969,7 +969,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     const p2 = monthPay(agr(), st.wage, list);
     return st.salary ? salaried(p2, st.salary) : p2;
   };
-  var wageOf = (j) => j.salary ? `${exact(j.salary)} kr/mån` : `${exact(j.wage)} kr/tim`;
+  var wageOf = (j) => j.salary ? `${exact(j.salary)} kr/mån` : `${exact(j.wage)} kr/tim`;
   var wageText = () => wageOf(st);
   var two = (n) => n.toFixed(2).replace(".", ",") + " kr/tim";
   var TEXT = {
@@ -978,7 +978,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
       sub: "Detaljhandelsavtalet",
       cite: "Detaljhandelsavtalet 2025–2027, § 8.1",
       rows: () => [["Måndag–fredag 18.15–20", "50 %"], ["Måndag–fredag efter 20", "70 %"], ["Lördag efter 12", "100 %"], ["Söndag och helgdag", "100 %"], ["Jul-, nyårs- och midsommarafton efter 12", "100 %"]],
-      foot: () => "Procent av timlönen. Detaljhandelsavtalet april 2025–mars 2027, § 8.1. Lager och e-handel har andra regler."
+      foot: () => "Anges i procent av timlönen. Detaljhandelsavtalet april 2025–mars 2027, § 8.1. Lager och e-handel har andra regler."
     },
     "hrf-visita": {
       short: "Restaurang och hotell",
@@ -988,7 +988,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
         const r = hrfRates(d);
         return [["Måndag–fredag 20–06", two(r.ob)], ["Lördag från 16", two(r.ob)], ["Söndag och helgdag från 06", two(r.ob)], ["Jul-, nyårs- och midsommarafton från 16", two(r.ob)], ["Natt 01–06, tillägget inräknat", two(r.ob + r.night)]];
       },
-      foot: () => `Belopp som gäller i ${monthName(st.month)}. Gröna Riksavtalet april 2025–mars 2027, § 13. Bagerier har ofta ett annat avtal, från Livs. Kolla vad som står i anställningsavtalet.`
+      foot: () => `Belopp som gäller i ${monthName(st.month)}. Gröna Riksavtalet april 2025–mars 2027, § 13. Bagerier har ofta ett annat avtal, från Livs. Kontrollera vad som står i ditt anställningsavtal.`
     },
     "kommunal-ab": {
       short: "Kommunal, AB 25",
@@ -1047,18 +1047,18 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     return `<button type="button" class="shift" data-edit="${s.id}" aria-label="Ändra passet ${dayText(s.date)}"><span class="d"><b>${Number(s.date.slice(8))}</b><br><span class="xs">${SHORT[weekday(d)]}</span></span><span class="m">${dot(s.start)}–${dot(s.end)}${n ? ` · ${n.toLowerCase()}` : s.breakMin ? ` · rast ${s.breakMin}` : ""}${strip(s, true)}</span><span class="k">${st.salary ? `<b style="color:var(--obt)">${p2.ob ? "+" + kr(p2.ob) : "–"}</b><br><span class="xs">${p2.ob ? "OB" : "inget OB"}</span>` : `<b>${kr(p2.base + p2.ob)}</b><br><span class="xs" style="color:var(--obt)">OB ${whole(p2.ob)}</span>`}</span></button>`;
   }
   var ABS = {
-    waiting: "De första sjuktimmarna, en femtedel av veckans arbetstid, ger ingen lön. Det är karensavdraget.",
-    "day-15": "Från dag 15 betalar arbetsgivaren ingen sjuklön. Då söker du sjukpenning hos Försäkringskassan.",
-    "add-all-shifts": "Avdraget beror på hur många dagar du har på schemat. Lägg in alla månadens pass, så blir det exakt."
+    waiting: "Karensavdraget innebär att de första sjuktimmarna, motsvarande en femtedel av veckans arbetstid, inte ger någon lön.",
+    "day-15": "Från och med dag 15 betalar arbetsgivaren ingen sjuklön. Då ansöker du i stället om sjukpenning hos Försäkringskassan.",
+    "add-all-shifts": "Avdraget beror på hur många dagar du är schemalagd. Lägg in månadens alla pass för att få en exakt uträkning."
   };
   var NOTES = {
-    "outside-agreement": "Datumet ligger utanför avtalsperioden april 2025–mars 2027, så beloppen kan vara fel.",
-    "handels-after-midnight": "Avtalet säger inget om OB mellan 00 och 06 på vardagar. Därför räknar vi inte med OB för de timmarna.",
-    "clock-change": "Klockan ställs om under passet. Vi utgår från tiderna du har skrivit in.",
-    "break-guessed": "Vi har lagt rasten mitt i passet. Skriv när den började för en exakt uträkning.",
+    "outside-agreement": "Datumet ligger utanför avtalsperioden april 2025–mars 2027, vilket betyder att beloppen kan vara fel.",
+    "handels-after-midnight": "Avtalet nämner inget om OB mellan klockan 00 och 06 på vardagar. Därför räknar vi inte med OB för de timmarna.",
+    "clock-change": "Klockan ställs om under passet. Vi utgår från de tider du har angett.",
+    "break-guessed": "Vi har lagt rasten mitt i passet. Ange när den började för att få en exakt uträkning.",
     "rounded-up": "OB-timmarna räknas ihop per månad och avrundas uppåt till närmaste halvtimme, enligt avtalet.",
-    "half-hours": "Varje påbörjad halvtimme med OB räknas som en hel, enligt avtalet.",
-    "under-one-hour": "Du har mindre än en timme av en viss sorts OB den här månaden. Då betalas inget OB för den tiden."
+    "half-hours": "Varje påbörjad halvtimme med OB räknas som en hel halvtimme, enligt avtalet.",
+    "under-one-hour": "Du har mindre än en timme av en viss typ av OB den här månaden, och då betalas inget tillägg för den tiden."
   };
   var attr = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   var note = (t) => `<p class="s" style="display:flex;gap:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.1"/></svg><span>${t}</span></p>`;
@@ -1079,15 +1079,15 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
       $("toast").hidden = true;
     }, before ? 7e3 : 2500);
   }
-  var TAXHINT = "Numret står på lönebeskedet. Gäller dig som är under 66 år.";
+  var TAXHINT = "Du hittar numret på ditt lönebesked. Uträkningen gäller dig som är under 66 år.";
   var taxOptions = () => `<option value="0">Visa bara lön före skatt</option>${TABLES.map((t) => `<option value="${t}" ${st.tax === t ? "selected" : ""}>Tabell ${t}</option>`).join("")}<option value="1" ${st.tax === 1 ? "selected" : ""}>Extrajobb, 30 % skatt</option>`;
   function setupForm(first) {
     const opt = (a, sub) => `<label class="card" style="display:flex;align-items:center;gap:12px;margin:0;color:var(--ink);cursor:pointer;font-size:17px;line-height:24px"><input type="radio" name="agr" id="s-${a.id}" value="${a.id}" ${st.agr === a.id ? "checked" : ""} ><span>${a.name}<br><small>${sub}</small></span></label>`;
     return `${phone() && !first ? `<div><label for="s-name">Namn på jobbet (valfritt)</label><input id="s-name" maxlength="40" autocomplete="off" placeholder="till exempel Butik Centrum" value="${attr(st.name)}"></div>` : ""}<fieldset style="border:0;display:grid;gap:8px"><legend class="s" style="padding:0;margin-bottom:8px">Vilket avtal har du?</legend>${agreements.map((a) => opt(a, TEXT[a.id].sub)).join("")}</fieldset>
   <fieldset style="border:0"><legend class="s" style="padding:0;margin-bottom:8px">Hur får du betalt?</legend><div class="seg"><label><input type="radio" name="pay" id="s-hour" value="0" ${st.salary ? "" : "checked"}>Timlön</label><label><input type="radio" name="pay" id="s-month" value="1" ${st.salary ? "checked" : ""}>Månadslön</label></div></fieldset>
-  <div id="p-month" ${st.salary ? "" : "hidden"} style="display:grid;gap:24px"><div><label for="s-sal">Månadslön före skatt, utan OB</label><input id="s-sal" inputmode="decimal" autocomplete="off" placeholder="till exempel 28 500" value="${st.salary ? exact(st.salary).replace(/\u00a0/g, " ") : ""}"><p class="err" id="s-serr" hidden style="margin-top:8px">Skriv din månadslön i kronor, till exempel 28 500.</p></div>
-  <div id="p-week"><label for="s-week">Timmar per vecka i ditt avtal</label><input id="s-week" inputmode="decimal" autocomplete="off" value="${exact(hoursWeek())}"><p class="s" style="margin-top:8px"><span id="p-full">Heltid är ${exact(FULL[st.agr])}.</span> Används för OB i procent och för avdrag när du är borta.</p></div></div>
-  <div id="p-hour" ${st.salary ? "hidden" : ""}><label for="s-wage">Timlön före skatt, utan semesterersättning</label><input id="s-wage" inputmode="decimal" autocomplete="off" placeholder="till exempel 165" value="${st.wage && !st.salary ? exact(st.wage).replace(/\u00a0/g, "") : ""}"><p class="err" id="s-err" hidden style="margin-top:8px">Skriv din timlön i kronor, till exempel 165 eller 165,50.</p></div>
+  <div id="p-month" ${st.salary ? "" : "hidden"} style="display:grid;gap:24px"><div><label for="s-sal">Månadslön före skatt, utan OB</label><input id="s-sal" inputmode="decimal" autocomplete="off" placeholder="till exempel 28 500" value="${st.salary ? exact(st.salary).replace(/\u00a0/g, " ") : ""}"><p class="err" id="s-serr" hidden style="margin-top:8px">Ange din månadslön i kronor, till exempel 28 500.</p></div>
+  <div id="p-week"><label for="s-week">Timmar per vecka i ditt avtal</label><input id="s-week" inputmode="decimal" autocomplete="off" value="${exact(hoursWeek())}"><p class="s" style="margin-top:8px"><span id="p-full">Heltid är ${exact(FULL[st.agr])}.</span> Används för att räkna ut OB i procent och avdrag vid frånvaro.</p></div></div>
+  <div id="p-hour" ${st.salary ? "hidden" : ""}><label for="s-wage">Timlön före skatt, utan semesterersättning</label><input id="s-wage" inputmode="decimal" autocomplete="off" placeholder="till exempel 165" value="${st.wage && !st.salary ? exact(st.wage).replace(/\u00a0/g, "") : ""}"><p class="err" id="s-err" hidden style="margin-top:8px">Ange din timlön i kronor, till exempel 165 eller 165,50.</p></div>
   <div><label for="s-tax-b">Skattetabell (valfritt)</label>${pickBtn("s-tax")}<select id="s-tax" title="Skattetabell" data-hint="${TAXHINT}" hidden>${taxOptions()}</select><p class="s" style="margin-top:8px">${TAXHINT}</p></div>
   <div style="display:grid;gap:8px"><button class="btn go">${first ? "Börja" : "Spara"}</button>${first ? '<button type="button" class="btn" id="s-demo">Visa en exempelmånad</button>' : `<button type="button" class="btn" id="s-back">Avbryt</button>${adding ? "" : `<button type="button" class="link" id="s-clear">Rensa alla pass och belopp</button>${st.rest.length ? '<button type="button" class="link" id="s-drop">Ta bort jobbet</button>' : ""}`}`}</div>`;
   }
@@ -1122,9 +1122,9 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     $("lon-body").innerHTML = `${demo}${seg()}<div><small>Beräknad lön före skatt</small><div class="big">${kr(total)}</div>${afterTax(total)}</div>
   ${!top ? "" : `${fixed ? '<small style="margin-bottom:-12px">OB per pass</small>' : ""}<div role="img" aria-label="${fixed ? "OB per pass" : "Lön per pass, grundlön och OB"}" style="display:flex;align-items:flex-end;gap:${list.length > 14 ? 3 : 8}px">${bars}</div>`}
   <div class="card" id="sum" style="padding:0 16px"><div style="margin-top:-1px">${row("var(--base)", fixed ? "Månadslön" : `Grundlön, ${hours(p2.minutes)}`, kr(p2.base))}${row("var(--ob)", "OB-tillägg", kr(p2.ob))}${ab.deduct ? row("transparent", "Avdrag för frånvaro", "−" + kr(ab.deduct)) : ""}${sick || [...ab.each.values()].some((e) => e.kind === "sick") ? row("transparent", ab.ob ? "Sjuklön, med OB" : "Sjuklön", kr(sick)) : ""}${fixed ? row("transparent", "Tid i passen", hours(p2.minutes)) : a.holidayPay === null ? "" : row("transparent", `Semesterersättning <small style="white-space:nowrap">${exact(a.holidayPay * 100)} %</small>`, kr(p2.holidayPay))}</div></div>
-  ${fixed ? note(`Semestertillägg ingår inte.${a.id === "handels-butik" ? " Får du ledigt i stället för OB i pengar stämmer inte OB-raden." : ""}`) : a.holidayPay === null ? note("Semesterersättning på grundlönen ingår inte. I OB-beloppen är den redan inräknad.") : a.id === "hrf-visita" ? note("Avtalet säger inte tydligt om OB ska ingå när semesterersättningen räknas ut. Vi räknar med att det ingår.") : ""}${p2.notes.filter((n) => n !== "break-guessed" && n !== "clock-change").map((n) => note(NOTES[n])).join("")}${ab.notes.map((n) => note(ABS[n])).join("")}
-  ${ab.fk ? `<div class="card" id="fk"><div class="split"><h2>Från Försäkringskassan</h2><b style="white-space:nowrap">cirka ${kr(ab.fk)}</b></div><p class="s" style="margin-top:4px">För VAB, före skatt. Betalas ut separat och syns inte på lönebeskedet. Beloppet räknas på grundlönen, så med mycket OB kan det bli mer. Du måste ansöka själv.</p></div>` : ""}
-  ${all.length ? `<div id="last"><h2 style="margin-bottom:8px">Senaste passet</h2><div class="card" style="padding:0 16px">${shiftRow(all[all.length - 1])}</div></div>` : `<p class="s">Inga pass i ${monthName(st.month)}, så inget OB än.</p>`}${upcoming()}`;
+  ${fixed ? note(`Semestertillägg ingår inte.${a.id === "handels-butik" ? " Får du ledig tid i stället för OB i pengar stämmer inte beloppet för OB." : ""}`) : a.holidayPay === null ? note("Semesterersättning på grundlönen ingår inte. I OB-beloppen är den redan inräknad.") : a.id === "hrf-visita" ? note("Avtalet anger inte tydligt om OB ska ingå när semesterersättningen räknas ut. Vi utgår från att det ingår.") : ""}${p2.notes.filter((n) => n !== "break-guessed" && n !== "clock-change").map((n) => note(NOTES[n])).join("")}${ab.notes.map((n) => note(ABS[n])).join("")}
+  ${ab.fk ? `<div class="card" id="fk"><div class="split"><h2>Från Försäkringskassan</h2><b style="white-space:nowrap;flex:none">cirka ${kr(ab.fk)}</b></div><p class="s" style="margin-top:4px">Ersättning för VAB, före skatt. Den betalas ut separat och syns inte på lönebeskedet. Beloppet räknas på grundlönen, så det kan bli högre om du har mycket OB. Du behöver själv ansöka om ersättningen.</p></div>` : ""}
+  ${all.length ? `<div id="last"><h2 style="margin-bottom:8px">Senaste passet</h2><div class="card" style="padding:0 16px">${shiftRow(all[all.length - 1])}</div></div>` : `<p class="s">Inga pass i ${monthName(st.month)}, så det finns inget OB än.</p>`}${upcoming()}`;
   }
   function yearOfJob(y) {
     const out = [];
@@ -1151,8 +1151,8 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     $("lon-body").innerHTML = `${seg()}<div><small>Beräknad lön före skatt</small><div class="big">${kr(sum2("total"))}</div></div>
   <div style="display:flex;align-items:flex-end;gap:6px">${bars}</div>
   <div class="card" id="sum" style="padding:0 16px"><div style="margin-top:-1px">${row("var(--base)", st.salary ? "Månadslön" : "Grundlön", kr(sum2("base")))}${row("var(--ob)", "OB-tillägg", kr(sum2("ob")))}${sum2("hol") ? row("transparent", "Semesterersättning", kr(sum2("hol"))) : ""}${sum2("sick") ? row("transparent", "Sjuklön", kr(sum2("sick"))) : ""}${sum2("cut") ? row("transparent", "Avdrag för frånvaro", "−" + kr(sum2("cut"))) : ""}</div></div>
-  <div class="card split" id="found"><div>${miss.length ? `Saknad lön du har hittat<br><small>I ${listed(miss.map((m) => MONTHS2[Number(m.month.slice(5)) - 1]))}</small>` : told ? "Inget saknas<br><small>I de lönebesked du har fyllt i</small>" : "Inga lönebesked ifyllda<br><small>Fyll i dem under Lönebesked, så ser du här om något saknats under året.</small>"}</div>${miss.length ? `<b style="font-size:22px;line-height:28px;white-space:nowrap">${kr(sum2("gap"))}</b>` : ""}</div>
-  ${l.length < 12 ? note(`Bara månader där du har lagt in pass räknas med, ${l.length} av 12.`) : ""}`;
+  <div class="card split" id="found"><div>${miss.length ? `Saknad lön du har hittat<br><small>I ${listed(miss.map((m) => MONTHS2[Number(m.month.slice(5)) - 1]))}</small>` : told ? "Inget saknas<br><small>I de lönebesked du har fyllt i</small>" : "Inga lönebesked ifyllda<br><small>Fyll i dem under Lönebesked, så ser du här om något har saknats under året.</small>"}</div>${miss.length ? `<b style="font-size:22px;line-height:28px;white-space:nowrap">${kr(sum2("gap"))}</b>` : ""}</div>
+  ${l.length < 12 ? note(`Endast månader där du har lagt in pass räknas med, ${l.length} av 12.`) : ""}`;
   }
   function afterTax(total) {
     if (!st.tax) return `<button type="button" class="link" id="tax" style="padding:8px 0">Visa lönen efter skatt</button><select id="q-tax" title="Skattetabell" data-hint="${TAXHINT}" hidden>${taxOptions()}</select>`;
@@ -1186,7 +1186,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
       const x = extra(d);
       if (!x) continue;
       const iso = isoDay(d), mine = st.shifts.find((s) => s.date === iso), h = Math.floor(x.from / 60);
-      days.push(`<button type="button" class="shift" data-day="${iso}"><span class="d"><b>${Number(iso.slice(8))}</b><br><span class="xs">${MONTHS2[Number(iso.slice(5, 7)) - 1].slice(0, 3)}</span></span><span class="m">${special(iso)}<br><small>${mine ? mine.kind ? KIND[mine.kind] : `Du jobbar ${dot(mine.start)}–${dot(mine.end)}` : x.from > 360 ? `Från kl. ${h}${x.from % 60 ? "." + x.from % 60 : ""}` : "Hela dagen"}</small></span><b class="k" style="color:var(--obt)">+${exact(x.ob)} kr/tim</b></button>`);
+      days.push(`<button type="button" class="shift" data-day="${iso}"><span class="d"><b>${Number(iso.slice(8))}</b><br><span class="xs">${MONTHS2[Number(iso.slice(5, 7)) - 1].slice(0, 3)}</span></span><span class="m">${special(iso)}<br><small>${mine ? mine.kind ? KIND[mine.kind] : `Du arbetar ${dot(mine.start)}–${dot(mine.end)}` : x.from > 360 ? `Från kl. ${h}${x.from % 60 ? "." + x.from % 60 : ""}` : "Hela dagen"}</small></span><b class="k" style="color:var(--obt)">+${exact(x.ob)} kr/tim</b></button>`);
     }
     return days.length ? `<div id="next"><h2 style="margin-bottom:8px">Kommande OB-dagar</h2><div class="card" style="padding:0 16px">${days.join("")}</div></div>` : "";
   }
@@ -1214,7 +1214,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
   function problem(s) {
     if (!DATE.test(s.date)) return "Välj ett datum.";
     if (!TIME.test(s.start) || !TIME.test(s.end)) return "Fyll i när passet börjar och slutar, till exempel 14 eller 14.30.";
-    if (brk && inp("f-break").value.trim() && !s.breakAt) return "Skriv när rasten började, till exempel 17.30, eller lämna tomt.";
+    if (brk && inp("f-break").value.trim() && !s.breakAt) return "Ange när rasten började, till exempel 17.30, eller lämna fältet tomt.";
     if (s.start === s.end) return "Passet börjar och slutar samma tid.";
     const [a, b] = span(s);
     if (brk >= b - a) return "Rasten är längre än passet.";
@@ -1235,7 +1235,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     const me = { ...s, id: editing?.id ?? 0 }, r = absence(agr(), person(), [...st.shifts.filter((o) => o.id !== editing?.id), me], s.date.slice(0, 7)), e = r.each.get(me), k = s.kind;
     const line = (t, sub, v) => `<div class="split"><span>${t}${sub ? `<br><span class="xs">${sub}</span>` : ""}</span><b style="white-space:nowrap">${v}</b></div>`, sick = round2(e.pay + e.ob);
     const rows = [e.deduct ? line("Avdrag på månadslönen", hours(e.minutes), "−" + kr(e.deduct)) : "", k === "sick" ? line(e.ob ? "Sjuklön 80 %, med OB" : "Sjuklön 80 %", e.sickDay > 14 ? `Dag ${e.sickDay}: ansök hos Försäkringskassan` : e.wait ? `${hours(Math.round(e.wait))} är karens, utan lön` : `Dag ${e.sickDay} i sjukperioden`, kr(sick)) : "", k === "vab" ? line("Från Försäkringskassan", "Före skatt, du ansöker själv", `cirka ${kr(e.fk)}`) : ""].join("");
-    const text = k === "holiday" ? st.salary ? "Månadslönen är oförändrad. Inget OB för passet, och semestertillägget ingår inte här." : "Passet ger ingen timlön. Med timlön får du semesterersättning i stället." : !st.salary && k !== "sick" ? "Arbetsgivaren betalar ingen lön för passet." : "";
+    const text = k === "holiday" ? st.salary ? "Månadslönen är oförändrad. Passet ger inget OB, och semestertillägget ingår inte här." : "Passet ger ingen timlön. Med timlön får du semesterersättning i stället." : !st.salary && k !== "sick" ? "Arbetsgivaren betalar ingen lön för passet." : "";
     return `<div class="card" style="display:grid;gap:12px">${rows}${text ? `<span class="s">${text}</span>` : ""}</div>${r.notes.includes("add-all-shifts") ? note(ABS["add-all-shifts"]) : ""}`;
   }
   function drawPreview() {
@@ -1259,10 +1259,10 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     }
     const p2 = shiftPay(agr(), st.wage, s), clash = hits(s), dn = dayNote(s.date);
     if (s.kind) {
-      $("preview").innerHTML = awayPreview(s) + (clash ? note("Du har redan ett pass då. Ändra det i stället för att lägga till ett nytt.") : "");
+      $("preview").innerHTML = awayPreview(s) + (clash ? note("Du har redan ett pass vid den tiden. Ändra det i stället för att lägga till ett nytt.") : "");
       return;
     }
-    $("preview").innerHTML = `<div class="card" style="display:grid;gap:12px"><div class="split"><span>${st.salary ? "OB på passet" : "Passet ger"}<br><small>${hours(p2.minutes)} betald tid</small></span><b style="font-size:22px;line-height:28px;white-space:nowrap">${kr(st.salary ? p2.ob : p2.base + p2.ob)}</b></div>${strip(s)}${p2.lines.length ? lineRows(p2.lines, s.date) : "<small>Inget OB på det här passet.</small>"}</div>
+    $("preview").innerHTML = `<div class="card" style="display:grid;gap:12px"><div class="split"><span>${st.salary ? "OB på passet" : "Passet ger"}<br><small>${hours(p2.minutes)} betald tid</small></span><b style="font-size:22px;line-height:28px;white-space:nowrap">${kr(st.salary ? p2.ob : p2.base + p2.ob)}</b></div>${strip(s)}${p2.lines.length ? lineRows(p2.lines, s.date) : "<small>Det här passet ger inget OB.</small>"}</div>
   ${dn ? note(dn) : ""}${clash ? note("Passet krockar med ett annat pass som du har lagt in.") : ""}${p2.notes.filter((n) => n !== "break-guessed" || p2.lines.length).map((n) => note(NOTES[n])).join("")}`;
   }
   function openForm(s, on) {
@@ -1304,7 +1304,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
   }
   function drawSlip() {
     const { rows } = compare(), show = (n) => n === void 0 ? "" : exact(n).replace(/\u00a0/g, " ");
-    $("slip").innerHTML = `<table class="cmp"><thead><tr><th scope="col">Kronor</th><th scope="col">Enligt avtalet</th><th scope="col">Lönebesked</th></tr></thead><tbody>${rows.map((r) => `<tr><th scope="row"><label for="l-${r.k}" style="all:unset">${r.k === "hol" ? "Semester" : r.label}</label></th><td>${exact(r.calc)}</td><td><input id="l-${r.k}" inputmode="decimal" autocomplete="off" placeholder="0" value="${show(r.got)}"></td></tr>`).join("")}</tbody></table>${st.salary && rows.some((r) => r.k === "abs") ? '<p class="xs" style="padding:4px 0 8px">Frånvaro: lägg ihop sjukavdrag, karensavdrag, VAB och sjuklön. Skriv minus framför om det blir ett avdrag.</p>' : ""}`;
+    $("slip").innerHTML = `<table class="cmp"><thead><tr><th scope="col">Kronor</th><th scope="col">Enligt avtalet</th><th scope="col">Lönebesked</th></tr></thead><tbody>${rows.map((r) => `<tr><th scope="row"><label for="l-${r.k}" style="all:unset">${r.k === "hol" ? "Semester" : r.label}</label></th><td>${exact(r.calc)}</td><td><input id="l-${r.k}" inputmode="decimal" autocomplete="off" placeholder="0" value="${show(r.got)}"></td></tr>`).join("")}</tbody></table>${st.salary && rows.some((r) => r.k === "abs") ? '<p class="xs" style="padding:4px 0 8px">Frånvaro: räkna ihop sjukavdrag, karensavdrag, VAB och sjuklön. Skriv ett minustecken framför beloppet om det blir ett avdrag.</p>' : ""}`;
     drawVerdict();
   }
   var cite = () => {
@@ -1315,7 +1315,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     const { a, list, rows } = compare(), ob = rows.find((r) => r.k === "ob"), base = rows.find((r) => r.k === "base"), hol = rows.find((r) => r.k === "hol");
     const extra2 = hol && hol.got !== void 0 && ob.gap > 0 && Math.abs(hol.gap - ob.gap * (a.holidayPay ?? 0)) < 1 && Math.abs(base.gap) < 1 ? ` Därför blir också semesterersättningen ${exact(hol.gap)} kr för låg.` : "";
     const c = findCause(a, st.wage, worked(), ob.gap), sums = (l) => l.map((x) => `${hours(x.minutes)} × ${exact(x.rate)} kr = ${exact(x.amount)} kr`).join(", ");
-    if (c?.kind === "all") return { head: "Trolig orsak: inget OB alls", html: `<p>Hela månadens OB saknas. Det kan också betalas ut nästa månad, så kolla nästa lönebesked först.${extra2}</p>`, plain: `Hela månadens OB-tillägg, ${exact(ob.gap)} kr, verkar saknas.${extra2}` };
+    if (c?.kind === "all") return { head: "Trolig orsak: inget OB alls", html: `<p>Hela månadens OB verkar saknas. Det kan också betalas ut nästa månad, så kontrollera nästa lönebesked först.${extra2}</p>`, plain: `Hela månadens OB-tillägg, ${exact(ob.gap)} kr, verkar saknas.${extra2}` };
     if (c?.kind === "shift") {
       const names = c.shifts.map((s2) => dayText(s2.date)), one = names.length === 1, s = c.shifts[0], sp = special(s.date);
       return {
@@ -1325,19 +1325,19 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
         plain: `${one ? `Det ser ut att vara OB för passet ${names[0]}, kl. ${dot(s.start)}–${dot(s.end)}` : `Det ser ut att vara OB för ett av passen ${names.slice(0, -1).join(", ")} eller ${names[names.length - 1]}`} (${c.lines.map((l) => named(l, s.date).toLowerCase()).join(" och ")}): ${sums(c.lines)}.${extra2}`
       };
     }
-    if (c?.kind === "category") return { plus: true, head: `Trolig orsak: ${c.line.label.toLowerCase()}`, html: `<p>Allt OB av den sorten verkar saknas: ${sums([c.line])}.${extra2}</p>`, plain: `Allt OB för ${c.line.label.toLowerCase()} verkar saknas: ${sums([c.line])}.${extra2}` };
+    if (c?.kind === "category") return { plus: true, head: `Trolig orsak: ${c.line.label.toLowerCase()}`, html: `<p>Allt OB av den typen verkar saknas: ${sums([c.line])}.${extra2}</p>`, plain: `Allt OB för ${c.line.label.toLowerCase()} verkar saknas: ${sums([c.line])}.${extra2}` };
     const abs = rows.find((r) => r.k === "abs");
-    if (abs && abs.gap >= 1 && ob.gap < 1 && base.gap < 1) return { head: "Trolig orsak: frånvaron", html: "<p>Kolla antalet timmar, att karensavdraget bara är gjort en gång och att du har fått 80 % av OB för sjuktimmarna. Avdraget kan också komma månaden efter.</p>", plain: "Skillnaden gäller avdrag och sjuklön för min frånvaro." };
-    if (base.gap >= 1 && ob.gap < 1 && st.salary) return { head: "Månadslönen skiljer sig", html: "<p>Kolla om lönebeskedet har avdrag, till exempel för sjukdom eller ledighet. Har du fått ny lön, ändra den under Lön och avtal.</p>", plain: "" };
-    if (base.gap >= 1 && ob.gap < 1) return { head: "Trolig orsak: timmar som saknas", html: `<p>Skillnaden i grundlön motsvarar ${hours(Math.round(base.gap / st.wage * 60))}. Kolla att alla pass finns med, och att rasterna stämmer.</p>`, plain: `Skillnaden i grundlön motsvarar ${hours(Math.round(base.gap / st.wage * 60))}.` };
+    if (abs && abs.gap >= 1 && ob.gap < 1 && base.gap < 1) return { head: "Trolig orsak: frånvaron", html: "<p>Kontrollera antalet timmar, att karensavdraget bara har gjorts en gång och att du har fått 80 % av OB för sjuktimmarna. Avdraget kan också komma månaden efter.</p>", plain: "Skillnaden gäller avdrag och sjuklön för min frånvaro." };
+    if (base.gap >= 1 && ob.gap < 1 && st.salary) return { head: "Månadslönen skiljer sig", html: "<p>Kontrollera om det finns avdrag på lönebeskedet, till exempel för sjukdom eller ledighet. Har du fått ny lön kan du ändra den under Lön och avtal.</p>", plain: "" };
+    if (base.gap >= 1 && ob.gap < 1) return { head: "Trolig orsak: timmar som saknas", html: `<p>Skillnaden i grundlön motsvarar ${hours(Math.round(base.gap / st.wage * 60))}. Kontrollera att alla pass finns med och att rasterna stämmer.</p>`, plain: `Skillnaden i grundlön motsvarar ${hours(Math.round(base.gap / st.wage * 60))}.` };
     return null;
   }
   function drawVerdict() {
     const { a, list, rows, any, gap } = compare(), box = (bad2, small, big, t = "") => `<div class="verdict${bad2 ? " bad" : ""}"><svg viewBox="0 0 24 24" aria-hidden="true">${bad2 ? '<path d="M12 4l9 16H3zM12 10v4M12 17v.1"/>' : '<circle cx="12" cy="12" r="9"/><path d="M8 12.500l3 3 5-6"/>'}</svg><div><span style="font-size:15px;line-height:20px">${small}</span><b class="${t}">${big}</b></div></div>`;
     for (const r of rows) $(`l-${r.k}`).style.cssText = r.gap >= 1 ? "color:var(--red);font-weight:600" : "";
     const bad = any && list.length > 0 && rows.some((r) => r.gap >= 1), c = bad ? causeText() : null;
-    $("verdict").innerHTML = !list.length ? `<p class="s">Inga pass i ${monthName(st.month)}. Lägg in passen först, så räknar vi ut vad som ska stå på lönebeskedet.</p>` : !any ? "" : gap >= 1 ? box(true, "Det verkar saknas", `${whole(gap)} kr`) : bad ? box(true, "Totalen går ihop, men raderna skiljer sig", "Kolla raderna i rött", "t") : gap <= -1 ? box(false, "Du har fått mer än vi räknat", `${whole(-gap)} kr`) : box(false, "Beloppen du fyllt i", "Det stämmer", "t");
-    const src = `<p class="xs">${cite()}. Uppskattning, inte juridisk rådgivning.</p>`, open = hasPlus() || st.sample, why = c?.html ? `<h2>${c.head}</h2>${c.html}` : "<h2>Vi hittar inget enskilt pass som förklarar skillnaden</h2><p>Kolla att alla pass och raster är rätt inlagda. Det kan också vara flera fel samtidigt.</p>";
+    $("verdict").innerHTML = !list.length ? `<p class="s">Inga pass i ${monthName(st.month)}. Lägg in passen först, så räknar vi ut vad som ska stå på lönebeskedet.</p>` : !any ? "" : gap >= 1 ? box(true, "Det verkar saknas", `${whole(gap)} kr`) : bad ? box(true, "Totalen går ihop, men raderna skiljer sig", "Se raderna i rött", "t") : gap <= -1 ? box(false, "Du har fått mer än vi har räknat ut", `${whole(-gap)} kr`) : box(false, "Beloppen du har fyllt i", "Det stämmer", "t");
+    const src = `<p class="xs">${cite()}. Uppskattning, inte juridisk rådgivning.</p>`, open = hasPlus() || st.sample, why = c?.html ? `<h2>${c.head}</h2>${c.html}` : "<h2>Vi hittar inget enskilt pass som förklarar skillnaden</h2><p>Kontrollera att alla pass och raster är rätt inlagda. Det kan också handla om flera fel samtidigt.</p>";
     $("cause").innerHTML = !bad ? "" : open ? letterOpen ? `<div><h2 id="lhead">Underlag till chefen</h2><p class="s">Tryck i texten om du vill ändra något.</p></div><textarea id="ltext" aria-labelledby="lhead" spellcheck="false"></textarea><button type="button" class="link" id="l-reset" style="justify-self:start;padding:4px 0" hidden>Återställ texten</button>` : `${why}${src}${st.sample ? `<p class="s">${phone() ? "I exemplet ser du vad Lönevakten Plus visar." : "I exemplet ser du vad Lönevakten Plus visar i appen."}</p>` : ""}` : `${c?.plus ? "" : `${why}${src}`}${locked(!!c?.plus)}`;
     if (bad && open && letterOpen) {
       inp("ltext").value = myLetter();
@@ -1357,7 +1357,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
   var MORE = '<path d="M9.500 6l6 6-6 6"/>';
   function locked(found) {
     const item = (t) => `<div style="display:flex;gap:12px;align-items:center"><span style="color:var(--mute);display:grid">${ICON(LOCK)}</span>${t}</div>`;
-    return `<div class="card" id="locked" style="display:grid;gap:12px"><h2>${found ? "Vi har hittat pass som förklarar varför" : "Ta upp det med chefen"}</h2>${found ? item("Vilket pass det gäller") : ""}${item("En färdig text att skicka till chefen")}${phone() ? "" : '<p class="s">Det visar Lönevakten Plus i appen, som snart kommer till Android.</p><a class="btn" id="tell" style="text-decoration:none;text-align:center;display:grid;place-items:center" href="mailto:dev.causality@gmail.com?subject=L%C3%B6nevakten%3A%20s%C3%A4g%20till%20n%C3%A4r%20appen%20finns&body=Hej!%20H%C3%B6r%20av%20er%20n%C3%A4r%20L%C3%B6nevakten%20finns%20som%20app%20f%C3%B6r%20Android.">Säg till när appen finns</a>'}</div>`;
+    return `<div class="card" id="locked" style="display:grid;gap:12px"><h2>${found ? "Vi har hittat pass som förklarar varför" : "Ta upp det med chefen"}</h2>${found ? item("Vilket pass det gäller") : ""}${item("En färdig text att skicka till chefen")}${phone() ? "" : '<p class="s">Det får du med Lönevakten Plus i appen, som snart kommer till Android.</p><a class="btn" id="tell" style="text-decoration:none;text-align:center;display:grid;place-items:center" href="mailto:dev.causality@gmail.com?subject=L%C3%B6nevakten%3A%20s%C3%A4g%20till%20n%C3%A4r%20appen%20finns&body=Hej!%20H%C3%B6r%20av%20er%20n%C3%A4r%20L%C3%B6nevakten%20finns%20som%20app%20f%C3%B6r%20Android.">Meddela mig när appen finns</a>'}</div>`;
   }
   var myLetter = () => st.letter?.from === letter() ? st.letter.text : letter();
   function fitLetter() {
@@ -1370,12 +1370,12 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     const { rows, gap } = compare(), c = causeText();
     return `Hej!
 
-Jag har gått igenom mitt lönebesked för passen i ${monthName(st.month)} och får det inte att gå ihop med avtalet. Kan du hjälpa mig att kolla?
+Jag har gått igenom mitt lönebesked för passen i ${monthName(st.month)} och får det inte att stämma med kollektivavtalet. Skulle du kunna hjälpa mig att kontrollera det?
 
 ${rows.filter((r) => r.gap >= 1).map((r) => `${r.label}: ${exact(r.calc)} kr enligt min uträkning, ${exact(r.got)} kr på lönebeskedet. Skillnad ${exact(r.gap)} kr.`).join("\n")}${gap >= 1 ? `
 Totalt: ${exact(gap)} kr före skatt.` : ""}
 
-${c?.plain ? c.plain + "\n\n" : ""}Jag har räknat enligt ${cite()}, med ${st.salary ? `månadslönen ${exact(st.salary)}` : `timlönen ${exact(st.wage)}`} kr. Säg gärna till om jag har missat något.
+${c?.plain ? c.plain + "\n\n" : ""}Jag har räknat enligt ${cite()}, med ${st.salary ? `månadslönen ${exact(st.salary)}` : `timlönen ${exact(st.wage)}`} kr. Säg gärna till om det är något jag har missat.
 
 Tack på förhand!`;
   }
@@ -1387,16 +1387,16 @@ Tack på förhand!`;
   };
   var tryPrice = () => {
     const p2 = shop?.plans.find((x) => x.id === "annual");
-    return p2 ? `${p2.trial ? "Därefter " : ""}${per(p2)}. Säg upp när du vill.` : "";
+    return p2 ? `${p2.trial ? "Därefter " : ""}${per(p2)}. Du kan säga upp när du vill.` : "";
   };
   var links = (l) => l.filter(([u]) => u).map(([u, t]) => `<a href="${u}">${t}</a>`).join("");
   function drawOffer() {
     const p2 = chosen(), end = p2?.trial ? dayMonth(trialEnd(today, p2.trial)) : "";
     const li = ["Se vilket pass som troligen blivit fel", "Få en färdig text att skicka till chefen", "Bli påmind när lönen kommer", "Lägg in flera jobb", "Se lönen för hela året", "Säkerhetskopiera och exportera dina pass"].map((t) => `<li>${ICON('<path d="M5 12.500l4.500 4.500L19 7.500"/>')}<span>${t}</span></li>`).join("");
     const sub = (x) => x.currency !== "SEK" ? "" : x.id === "annual" ? `ungefär ${whole(x.amount / 12)} kr i månaden` : `${whole(x.amount * 12)} kr på ett år`;
-    $("offer").innerHTML = `<h1 style="font-size:28px;line-height:32px;text-wrap:balance">Ta reda på vad som blivit fel med lönen</h1><ul class="ticks">${li}</ul>
+    $("offer").innerHTML = `<h1 style="font-size:28px;line-height:32px;text-wrap:balance">Ta reda på vad som har blivit fel med lönen</h1><ul class="ticks">${li}</ul>
   ${shop?.plans.length ? `<fieldset style="border:0;display:grid;gap:8px"><legend class="sr">Välj hur du betalar</legend>${shop.plans.map((x) => `<label class="plan"><input type="radio" name="plan" value="${x.id}" ${x.id === p2?.id ? "checked" : ""}><span style="flex:1;font-weight:600">${x.id === "annual" ? "Betala per år" : "Betala per månad"}</span><span style="text-align:right"><b>${tidyPrice(x.price)}</b><br><span class="xs">${sub(x)}</span></span></label>`).join("")}</fieldset>
-  <p>${end ? `Du betalar ingenting förrän den ${end}. Vi kan påminna dig tre dagar innan, och du kan säga upp när du vill.` : "Du kan säga upp när du vill i Google Play."}</p>` : `<div class="card"><h2>${asked ? "Google Play svarar inte" : "Hämtar priser"}</h2><p class="s" style="margin-top:4px">${asked ? "Kolla att du har internet och försök igen." : "Det tar bara ett ögonblick."}</p></div>`}`;
+  <p>${end ? `Du betalar ingenting förrän den ${end}. Vi kan påminna dig tre dagar innan, och du kan säga upp när du vill.` : "Du kan säga upp när du vill i Google Play."}</p>` : `<div class="card"><h2>${asked ? "Google Play svarar inte" : "Hämtar priser"}</h2><p class="s" style="margin-top:4px">${asked ? "Kontrollera din internetanslutning och försök igen." : "Det tar bara ett ögonblick."}</p></div>`}`;
     $("offer-cta").innerHTML = `${p2 ? `<button type="button" class="btn go" id="buy" ${busy ? "disabled" : ""}>${busy ? "Väntar på Google Play" : end ? `Prova gratis ${trialText(p2.trial)}` : "Skaffa Plus"}</button><p class="xs" style="text-align:center">${shop.test ? "Testversion: Plus är gratis och inget köp görs." : `${end ? "Därefter " : ""}${per(p2)} tills du säger upp i Google Play.`}</p>` : asked ? '<button type="button" class="btn go" id="again">Försök igen</button>' : ""}<div class="foot"><button type="button" class="link" id="restore">Återställ köp</button>${links([[define_BUILD_default.termsUrl, "Villkor"], [define_BUILD_default.privacyUrl, "Integritet"]])}</div>`;
   }
   function plusText() {
@@ -1414,14 +1414,14 @@ Tack på förhand!`;
     const pay = st.remind.pay, days = `<button type="button" class="pick small" id="r-day-b" data-pick="r-day" aria-haspopup="dialog"><span></span>${ICON(DOWN, 16)}</button><select id="r-day" title="När kommer lönen?" hidden>${Array.from({ length: 31 }, (_, i) => `<option value="${i + 1}" ${pay === i + 1 ? "selected" : ""}>${nth(i + 1)}</option>`).join("")}</select>`;
     const app = !!phone(), mail = (t, body = "") => `href="mailto:dev.causality@gmail.com?subject=${encodeURIComponent(t)}${body ? `&body=${encodeURIComponent(body)}` : ""}"`, link = (href, t, sub = "") => `<a class="line" ${href}><span>${t}${sub ? `<br><small>${sub}</small>` : ""}</span>${end(false)}</a>`, url = (u, t) => u ? link(`href="${u}"`, t) : "";
     $("set-sub").textContent = app ? plusText() : "";
-    $("set").innerHTML = `${on || !app ? "" : `<button type="button" class="card line" data-offer style="border:1px solid var(--line)"><span><b>${tryText()}</b><br><small>Se vad som blivit fel med lönen</small></span>${end(false)}</button>`}
+    $("set").innerHTML = `${on || !app ? "" : `<button type="button" class="card line" data-offer style="border:1px solid var(--line)"><span><b>${tryText()}</b><br><small>Se vad som har blivit fel med lönen</small></span>${end(false)}</button>`}
   <div><h2>${app ? "Mina jobb" : "Lön och avtal"}</h2><div class="card lines">${jobs().map((j) => line(`data-job="${j.id}"`, attr(jobName(j)), `${j.name ? TEXT[j.agr].short + ", " : ""}${wageOf(j)}`, end(false))).join("")}${app ? `<button type="button" class="line" id="job-add" style="justify-content:flex-start;gap:12px;font-weight:600">${ICON('<path d="M12 5v14M5 12h14"/>')}<span>Lägg till ett jobb</span>${on ? "" : end(true)}</button>` : ""}</div></div>
-  ${app ? `<div><h2>Påminnelser</h2><div class="card lines">${flip("r-pay", "När lönen kommer", pay ? days : `<small>${nth(25)}</small>`, pay > 0)}${flip("r-shift", "Efter varje pass", `<small>${st.remind.shift && !next ? "Lägg in kommande pass, så påminner vi när de slutar" : "Så att du inte glömmer tiderna"}</small>`, st.remind.shift)}</div></div>
+  ${app ? `<div><h2>Påminnelser</h2><div class="card lines">${flip("r-pay", "När lönen kommer", pay ? days : `<small>${nth(25)}</small>`, pay > 0)}${flip("r-shift", "Efter varje pass", `<small>${st.remind.shift && !next ? "Lägg in dina kommande pass, så påminner vi dig när de slutar" : "Så att tiderna blir rätt"}</small>`, st.remind.shift)}</div></div>
   <div><h2>Dina uppgifter</h2><div class="card lines">${line(on ? 'id="backup"' : "data-offer", "Säkerhetskopia", st.backup ? `Senast sparad ${st.backup === today ? "i dag" : `den ${dayMonth(st.backup)}`}` : "Spara allt i en fil", end(!on))}${line('id="fetch"', "Hämta en säkerhetskopia", "Ersätter det som finns i appen", end(false))}${line(on ? 'id="export"' : "data-offer", "Exportera", `Hela ${y} som kalkylblad`, end(!on))}</div></div>
 ` : ""}
   <div><h2 id="th">Utseende</h2><div class="seg three" role="group" aria-labelledby="th" style="margin-top:8px">${[["auto", "Automatiskt"], ["light", "Ljust"], ["dark", "Mörkt"]].map(([k, t]) => `<button type="button" data-theme-set="${k}" aria-pressed="${st.theme === k}">${t}</button>`).join("")}</div></div>
-  <div><h2>Om Lönevakten</h2><div class="card lines">${link(mail("Synpunkter på Lönevakten"), "Skicka synpunkter", "Berätta vad som är fel eller saknas")}${link(mail("Lönevakten för arbetsgivare", "Hej! Vi är en arbetsgivare och vill veta mer. Vi har ungefär ... anställda och följer avtalet ..."), "Är du arbetsgivare?")}${app && on && !shop?.test ? link('href="https://play.google.com/store/account/subscriptions?package=com.causality.lonevakten"', "Hantera Plus i Google Play") : ""}${url(define_BUILD_default.privacyUrl, "Integritetspolicy")}${url(define_BUILD_default.termsUrl, "Villkor")}</div></div>
-  <div class="s" style="display:grid;gap:4px"><p>${app ? `Lönevakten ${define_BUILD_default.version} (${define_BUILD_default.code})${define_BUILD_default.mode === "release" ? "" : ", testversion"}` : "Lönevakten"}, från Kawarimi Interactive.</p><p>${app ? "Dina uppgifter finns bara på din telefon. Vi ser dem aldrig." : "Dina uppgifter finns bara i den här webbläsaren. Vi ser dem aldrig."}</p>${!app ? "" : on ? shop?.test ? '<button type="button" class="link" id="end-test" style="justify-self:start">Stäng av Plus (testversion)</button>' : "" : '<button type="button" class="link" id="restore" style="justify-self:start">Återställ köp</button>'}</div>`;
+  <div><h2>Om Lönevakten</h2><div class="card lines">${link(mail("Synpunkter på Lönevakten"), "Skicka synpunkter", "Berätta gärna om något är fel")}${link(mail("Lönevakten för arbetsgivare", "Hej! Vi är en arbetsgivare och vill veta mer. Vi har ungefär ... anställda och följer avtalet ..."), "Är du arbetsgivare?")}${app && on && !shop?.test ? link('href="https://play.google.com/store/account/subscriptions?package=com.causality.lonevakten"', "Hantera Plus i Google Play") : ""}${url(define_BUILD_default.privacyUrl, "Integritetspolicy")}${url(define_BUILD_default.termsUrl, "Villkor")}</div></div>
+  <div class="s" style="display:grid;gap:4px"><p>${app ? `Lönevakten ${define_BUILD_default.version} (${define_BUILD_default.code})${define_BUILD_default.mode === "release" ? "" : ", testversion"}` : "Lönevakten"}, från Kawarimi Interactive.</p><p>${app ? "Dina uppgifter sparas bara på din telefon och skickas aldrig till oss." : "Dina uppgifter sparas bara i den här webbläsaren och skickas aldrig till oss."}</p>${!app ? "" : on ? shop?.test ? '<button type="button" class="link" id="end-test" style="justify-self:start">Stäng av Plus (testversion)</button>' : "" : '<button type="button" class="link" id="restore" style="justify-self:start">Återställ köp</button>'}</div>`;
   }
   function offer() {
     from = view === "offer" ? from : view;
@@ -1458,17 +1458,17 @@ Tack på förhand!`;
     busy = false;
     if (!r.plus) {
       if (view === "offer") drawOffer();
-      if (!r.cancelled) toast(what === "restore" ? r.ok ? "Vi hittar inget köp på det här Google-kontot." : "Google Play svarar inte. Försök igen." : "Köpet gick inte igenom. Du har inte betalat något.");
+      if (!r.cancelled) toast(what === "restore" ? r.ok ? "Vi kunde inte hitta något köp på det här Google-kontot." : "Google Play svarar inte. Försök igen." : "Köpet gick inte igenom, och du har inte betalat något.");
       return;
     }
     if (what === "buy") st.price = price;
     if (view === "offer") view = from;
     setPlus(r.plus);
     go(view);
-    toast("Plus är på.");
+    toast("Plus är aktiverat.");
     if (r.plus.trial && r.plus.renews) {
       if (await p2.askNotify()) plan2remind();
-      else toast("Plus är på. Tillåt aviseringar om du vill bli påmind innan gratistiden tar slut.");
+      else toast("Plus är aktiverat. Tillåt aviseringar om du vill bli påmind innan gratistiden tar slut.");
     }
   }
   var sending = null;
@@ -1792,7 +1792,7 @@ Tack på förhand!`;
         if (!pc.matches) $("cause").scrollIntoView({ block: "start" });
       } else navigator.clipboard.writeText(myLetter()).then(() => toast("Texten är kopierad.")).catch(() => {
         inp("ltext").select();
-        toast("Texten är markerad. Kopiera den själv.");
+        toast("Texten är markerad, så att du kan kopiera den själv.");
       });
     }
   });

@@ -59,7 +59,7 @@ nav{position:static;margin-left:auto;height:auto;padding:0;border:0;background:n
 .wrap{max-width:1184px;padding:32px}.app{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 480px;gap:32px;align-items:start}.view{padding:0}.cta{position:static;margin:0;padding:0;background:none}
 [data-view=pass] #v-lon,[data-view=form] #v-lon,[data-view=lon] #v-pass{display:flex!important}
 #v-lon{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px}#v-lon>.cta,#last,#v-pass [data-nav]{display:none}#v-lon h1{font-size:28px;line-height:36px}#v-lon .big{font-size:64px;line-height:72px}#v-lon #sum{border:0;border-radius:0;padding:0!important}
-#cal{display:block;padding:16px;border-radius:24px;order:2}#v-pass>.cta{order:1}#v-pass>#list{order:3}#v-lon #next>.card{border:0;padding:0!important}#v-form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+#list>p{display:none}#cal{display:block;padding:16px;border-radius:24px;order:2}#v-pass>.cta{order:1}#v-pass>#list{order:3}#v-lon #next>.card{border:0;padding:0!important}#v-form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
 #v-start,#v-lonebesked{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:32px 64px;align-items:start}#v-start{padding:32px 0;grid-template-rows:auto 1fr}#v-start h1{font-size:52px!important;line-height:56px!important}#v-start h1+p{font-size:20px;line-height:30px}#list:not(.all) .shift:nth-child(n+7){display:none}#list:not(.all) .shift:nth-child(6){border:0}#list:not(.all) #all{display:block}#setup{grid-area:1/2/3/3;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px}
 #v-lonebesked>.head,#v-lonebesked>.jobs{grid-column:1/-1}#v-pass>.jobs{display:none}#v-offer,#v-settings{grid-column:1/-1;width:100%;max-width:560px;margin:auto}.jobs{margin:0;padding:0}.l,.r{display:grid;gap:24px}#v-lonebesked h1{font-size:28px;line-height:36px}
 .info,.info[hidden]{display:grid!important;grid-template-columns:1fr 1fr;gap:16px 64px;border-top:1px solid var(--line);margin-top:48px;padding:32px 0}#rules{grid-area:1/2/5/3}.info h2{font-size:22px;line-height:28px}#toast{bottom:32px}}
@@ -161,7 +161,7 @@ nav{position:static;margin-left:auto;height:auto;padding:0;border:0;background:n
 @media(max-width:999px){.w-in{width:min(672px,100% - 32px)}.w-grid{grid-template-columns:1fr}.w-sec{padding-block:48px}.w-sec h2{font-size:28px;line-height:34px}.w-sec .sub{font-size:17px;line-height:25px;margin-bottom:24px}.w-steps .pic{height:300px}.w-band{padding:28px 24px;border-radius:20px}.w-band a{flex:1;justify-content:center}.w-foot .cols{grid-template-columns:1fr 1fr;gap:32px 24px}.w-foot .cols>:first-child,.w-foot .tell{grid-column:1/-1}.w-ask{grid-template-columns:1fr}}
 html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}body{padding-bottom:0}#gear,#gear[hidden],.w-home,header .w-menu,.w-ticks,#more,#info>.xs{display:none!important}
 body[data-view=start]:has(#demo:not([hidden])) .w-home,.w-all .w-home{display:block!important}body[data-view=start]:has(#demo:not([hidden])) .w-ticks{display:grid!important}body[data-view=start] #info{display:none!important}.w-ticks{margin-top:24px!important;gap:12px;font-size:17px;line-height:24px}
-header .w-theme{margin:0 -12px 0 0}.w-sec p{margin:0}.w-edit{border:0;background:none;padding:12px 8px;margin:-12px -4px;font-size:15px;line-height:20px;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+header .w-theme{margin:0 -12px 0 0}.w-sec p{margin:0}.w-edit{border:0;background:none;padding:12px 0;margin:-12px 0;font-size:15px;line-height:20px;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 #info h2{margin-bottom:8px}#info{gap:0}#rules{margin:20px 0 24px}.w-rules{display:flex;align-items:center;gap:4px;min-height:44px;font-weight:600;text-decoration:none;width:max-content}.w-rules:hover{text-decoration:underline}.w-rules svg{width:20px;height:20px}#info>.s{margin-top:8px}
 @media(max-width:999px){header{max-width:none;min-height:64px;padding:0 max(16px,calc((100% - 640px)/2));background:var(--nav);border-bottom:1px solid var(--line);font-size:20px;gap:12px}header>svg{width:28px;height:28px}header .w-theme{margin-left:auto}.view{padding-top:24px}#info{padding:8px 16px 40px}body:has(#demo[hidden]) .w-foot{padding-bottom:calc(104px + var(--bot))}body[data-view=start]:has(#demo:not([hidden])) .app{min-height:0}body[data-view=start]:has(#demo:not([hidden])) .view{padding-block:32px 48px}}
 @media(min-width:1000px){header{gap:8px}header>svg{margin-right:4px}.w-sec{scroll-margin-top:72px}.w-steps .pic{height:320px}.wrap{padding:40px 32px 72px}
@@ -1111,10 +1111,10 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
       return;
     }
     const a = agr(), list = worked(), ab = away(), all = ofMonth(), p2 = payFor(list), fixed = st.salary > 0, sick = round2(ab.pay + ab.ob), total = round2(p2.total + sick - ab.deduct);
-    $("agr").innerHTML = `${TEXT[a.id].short}, ${wageText()}${site ? ' <button type="button" class="w-edit" id="edit" aria-label="Ändra avtal och lön">Ändra</button>' : ""}`;
+    $("agr").innerHTML = `<span style="margin-right:8px">${TEXT[a.id].short}, ${wageText()}</span>${site ? ' <button type="button" class="w-edit" id="edit" aria-label="Ändra avtal och lön">Ändra</button>' : ""}`;
     const demo = st.sample ? `<div class="card split" style="align-items:center"><span class="s">Det här är en påhittad exempelmånad.</span><button type="button" class="btn" id="own" style="width:auto;flex:none">Börja med mina pass</button></div>` : "";
     if (!all.length && !fixed) {
-      $("lon-body").innerHTML = `${demo}${seg()}<div class="card"><h2>Inga pass i ${monthName(st.month)}</h2><p class="s" style="margin-top:4px">Lägg till ditt första pass, så ser du direkt vad det ger.</p></div>${upcoming()}`;
+      $("lon-body").innerHTML = `${demo}${seg()}<p class="s">Inga pass i ${monthName(st.month)}.</p>${upcoming()}`;
       return;
     }
     const each = list.map((s) => ({ s, p: shiftPay(a, st.wage, s) })), top = Math.max(0, ...each.map((e) => (fixed ? 0 : e.p.base) + e.p.ob)), px = (n) => `calc(var(--h) * ${(n / top).toFixed(4)})`, every = Math.ceil(list.length / 10);
@@ -1124,7 +1124,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
   <div class="card" id="sum" style="padding:0 16px"><div style="margin-top:-1px">${row("var(--base)", fixed ? "Månadslön" : `Grundlön, ${hours(p2.minutes)}`, kr(p2.base))}${row("var(--ob)", "OB-tillägg", kr(p2.ob))}${ab.deduct ? row("transparent", "Avdrag för frånvaro", "−" + kr(ab.deduct)) : ""}${sick || [...ab.each.values()].some((e) => e.kind === "sick") ? row("transparent", ab.ob ? "Sjuklön, med OB" : "Sjuklön", kr(sick)) : ""}${fixed ? row("transparent", "Tid i passen", hours(p2.minutes)) : a.holidayPay === null ? "" : row("transparent", `Semesterersättning <small style="white-space:nowrap">${exact(a.holidayPay * 100)} %</small>`, kr(p2.holidayPay))}</div></div>
   ${fixed ? note(`Semestertillägg ingår inte.${a.id === "handels-butik" ? " Får du ledigt i stället för OB i pengar stämmer inte OB-raden." : ""}`) : a.holidayPay === null ? note("Semesterersättning på grundlönen ingår inte. I OB-beloppen är den redan inräknad.") : a.id === "hrf-visita" ? note("Avtalet säger inte tydligt om OB ska ingå när semesterersättningen räknas ut. Vi räknar med att det ingår.") : ""}${p2.notes.filter((n) => n !== "break-guessed" && n !== "clock-change").map((n) => note(NOTES[n])).join("")}${ab.notes.map((n) => note(ABS[n])).join("")}
   ${ab.fk ? `<div class="card" id="fk"><div class="split"><h2>Från Försäkringskassan</h2><b style="white-space:nowrap">cirka ${kr(ab.fk)}</b></div><p class="s" style="margin-top:4px">För VAB, före skatt. Betalas ut separat och syns inte på lönebeskedet. Beloppet räknas på grundlönen, så med mycket OB kan det bli mer. Du måste ansöka själv.</p></div>` : ""}
-  ${all.length ? `<div id="last"><h2 style="margin-bottom:8px">Senaste passet</h2><div class="card" style="padding:0 16px">${shiftRow(all[all.length - 1])}</div></div>` : `<div class="card"><h2>Inga pass i ${monthName(st.month)}</h2><p class="s" style="margin-top:4px">Lägg till dina pass, så ser du vad OB ger ovanpå månadslönen.</p></div>`}${upcoming()}`;
+  ${all.length ? `<div id="last"><h2 style="margin-bottom:8px">Senaste passet</h2><div class="card" style="padding:0 16px">${shiftRow(all[all.length - 1])}</div></div>` : `<p class="s">Inga pass i ${monthName(st.month)}, så inget OB än.</p>`}${upcoming()}`;
   }
   function yearOfJob(y) {
     const out = [];
@@ -1140,7 +1140,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     const y = st.month.slice(0, 4), l = yearOfJob(y), sum2 = (k) => round2(l.reduce((t, m) => t + m[k], 0));
     $("agr").textContent = jobName(st);
     if (!l.length) {
-      $("lon-body").innerHTML = `${seg()}<div class="card"><h2>Inga pass under ${y}</h2><p class="s" style="margin-top:4px">Bläddra till ett annat år, eller lägg in pass så ser du året växa fram.</p></div>`;
+      $("lon-body").innerHTML = `${seg()}<p class="s">Inga pass under ${y}.</p>`;
       return;
     }
     const top = Math.max(1, ...l.map((m) => m.base + m.ob)), px = (n) => `calc(var(--h) * 1.25 * ${(n / top).toFixed(4)})`, miss = l.filter((m) => m.gap), told = l.filter((m) => m.slip !== null).length;
@@ -1203,7 +1203,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     drawCal();
     const list = ofMonth().reverse();
     $("count").textContent = `${cap(monthName(st.month))}, ${list.length} pass`;
-    $("list").innerHTML = list.length ? `<div class="card" style="padding:0 16px">${list.map(shiftRow).join("")}</div>${list.length > 6 ? `<button type="button" class="btn" id="all">Visa alla ${list.length} pass</button>` : ""}` : `<div class="card"><h2>Inga pass än</h2><p class="s" style="margin-top:4px">Tryck på Lägg till pass för att börja.</p></div>`;
+    $("list").innerHTML = list.length ? `<div class="card" style="padding:0 16px">${list.map(shiftRow).join("")}</div>${list.length > 6 ? `<button type="button" class="btn" id="all">Visa alla ${list.length} pass</button>` : ""}` : `<p class="s">Inga pass än. Tryck på Lägg till pass för att börja.</p>`;
   }
   var kind = () => $("f-kind").value || void 0;
   var draft = () => ({ ...kind() ? { kind: kind() } : {}, date: inp("f-date").value, start: time("f-start"), end: time("f-end"), breakMin: brk, ...brk && time("f-break") ? { breakAt: time("f-break") } : {} });
@@ -1336,7 +1336,7 @@ body[data-view=start]:has(#demo[hidden]) #v-start{grid-template:auto auto/minmax
     const { a, list, rows, any, gap } = compare(), box = (bad2, small, big, t = "") => `<div class="verdict${bad2 ? " bad" : ""}"><svg viewBox="0 0 24 24" aria-hidden="true">${bad2 ? '<path d="M12 4l9 16H3zM12 10v4M12 17v.1"/>' : '<circle cx="12" cy="12" r="9"/><path d="M8 12.500l3 3 5-6"/>'}</svg><div><span style="font-size:15px;line-height:20px">${small}</span><b class="${t}">${big}</b></div></div>`;
     for (const r of rows) $(`l-${r.k}`).style.cssText = r.gap >= 1 ? "color:var(--red);font-weight:600" : "";
     const bad = any && list.length > 0 && rows.some((r) => r.gap >= 1), c = bad ? causeText() : null;
-    $("verdict").innerHTML = !list.length ? `<div class="card"><h2>Inga pass i ${monthName(st.month)}</h2><p class="s">Lägg in passen först, så räknar vi ut vad som ska stå här.</p></div>` : !any ? "" : gap >= 1 ? box(true, "Det verkar saknas", `${whole(gap)} kr`) : bad ? box(true, "Totalen går ihop, men raderna skiljer sig", "Kolla raderna i rött", "t") : gap <= -1 ? box(false, "Du har fått mer än vi räknat", `${whole(-gap)} kr`) : box(false, "Beloppen du fyllt i", "Det stämmer", "t");
+    $("verdict").innerHTML = !list.length ? `<p class="s">Inga pass i ${monthName(st.month)}. Lägg in passen först, så räknar vi ut vad som ska stå på lönebeskedet.</p>` : !any ? "" : gap >= 1 ? box(true, "Det verkar saknas", `${whole(gap)} kr`) : bad ? box(true, "Totalen går ihop, men raderna skiljer sig", "Kolla raderna i rött", "t") : gap <= -1 ? box(false, "Du har fått mer än vi räknat", `${whole(-gap)} kr`) : box(false, "Beloppen du fyllt i", "Det stämmer", "t");
     const src = `<p class="xs">${cite()}. Uppskattning, inte juridisk rådgivning.</p>`, open = hasPlus() || st.sample, why = c?.html ? `<h2>${c.head}</h2>${c.html}` : "<h2>Vi hittar inget enskilt pass som förklarar skillnaden</h2><p>Kolla att alla pass och raster är rätt inlagda. Det kan också vara flera fel samtidigt.</p>";
     $("cause").innerHTML = !bad ? "" : open ? letterOpen ? `<div><h2 id="lhead">Underlag till chefen</h2><p class="s">Tryck i texten om du vill ändra något.</p></div><textarea id="ltext" aria-labelledby="lhead" spellcheck="false"></textarea><button type="button" class="link" id="l-reset" style="justify-self:start;padding:4px 0" hidden>Återställ texten</button>` : `${why}${src}${st.sample ? `<p class="s">${phone() ? "I exemplet ser du vad Lönevakten Plus visar." : "I exemplet ser du vad Lönevakten Plus visar i appen."}</p>` : ""}` : `${c?.plus ? "" : `${why}${src}`}${locked(!!c?.plus)}`;
     if (bad && open && letterOpen) {

@@ -1,6 +1,6 @@
 /* Farm Capitalist landing page. Colours and edges follow the game: wood, parchment, gold, 3-4 px dark outlines. */
 @font-face { font-family: 'Press Start 2P'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/press-start-2p-latin.woff2') format('woff2'); }
-@font-face { font-family: 'DotGothic16'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/dotgothic16-landing.woff2') format('woff2'); }
+@font-face { font-family: 'DotGothic16'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/dotgothic16-landing.woff2?v=2') format('woff2'); }
 
 :root {
   color-scheme: light;

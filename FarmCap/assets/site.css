@@ -101,7 +101,7 @@ html.lb-open { overflow: hidden; }
 .lb { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 12px; background: rgba(20, 12, 6, 0.97); overscroll-behavior: contain; }
 .lb[hidden] { display: none; }
 .lb-fig { display: flex; flex-direction: column; align-items: center; gap: 10px; max-width: 100%; margin: 0; }
-.lb-fig img { display: block; width: auto; max-width: 92vw; aspect-ratio: 1 / 2; object-fit: contain; border: 4px solid var(--ink); background: var(--parch); box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.5);
+.lb-fig img { display: block; width: auto; max-width: 92vw; object-fit: contain; border: 4px solid var(--ink); background: var(--parch); box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.5);
   height: max(200px, min(calc(100vh - 270px), 1100px)); height: max(200px, min(calc(100dvh - 270px), 1100px)); }
 .lb-fig figcaption { max-width: min(92vw, 30em); font-size: 15px; line-height: 1.4; text-align: center; color: var(--cream); }
 .lb-nav { display: flex; align-items: center; gap: 16px; }

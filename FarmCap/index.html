@@ -26,7 +26,7 @@
     if (/^ja\b/i.test(l) && !/[?&]lang=en\b/.test(location.search)) location.replace('ja.html' + location.hash);
   } catch (e) {}
 </script>
-<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="stylesheet" href="assets/site.css?v=4">
 <script src="assets/lightbox.js" defer></script>
 </head>
 <body>
@@ -57,6 +57,14 @@
 
   <section class="how">
     <h2>How it plays</h2>
+    <article class="card feature">
+      <p class="cross" role="img" aria-label="Watermelon plus cow equals Cowmelon"><img class="sprite" src="assets/icons/watermelon.png" width="72" height="72" alt=""><b>+</b><img class="sprite" src="assets/icons/cow.png" width="72" height="72" alt=""><b>=</b><img class="sprite" src="assets/icons/cowmelon.png" width="144" height="144" alt=""></p>
+      <div>
+        <p class="new">New</p>
+        <h3>The Greenhouse: cross your crops</h3>
+        <p>Put a watermelon and a cow in the Greenhouse and you get a Cowmelon. Corn and a chicken? Popcorn Chicken. There are 25 hybrids to find, and every one you plant changes how that crop works.</p>
+      </div>
+    </article>
     <div class="cards">
       <article class="card">
         <img class="sprite" src="assets/icons/carrot.png" width="72" height="72" alt="">
@@ -97,6 +105,7 @@
     <p class="hint">Click or tap a screenshot to see it larger.</p>
     <ul class="shots" tabindex="0" role="group" aria-label="Screenshots of the game. Scroll sideways to see more." data-close="Close" data-prev="Previous screenshot" data-next="Next screenshot">
         <li><a class="shot" href="assets/shots/en/01-big.png"><img src="assets/shots/en/01.jpg" width="230" height="460" loading="lazy" alt="Plant. Grow. Profit! The farm, with crops to buy and the farmer in the scene above"></a></li>
+        <li><a class="shot" href="assets/shots/en/09-big.png"><img src="assets/shots/en/09.jpg" width="230" height="460" loading="lazy" alt="Cross your crops: the Seed Book with 25 hybrids to find"></a></li>
         <li><a class="shot" href="assets/shots/en/02-big.png"><img src="assets/shots/en/02.jpg" width="230" height="460" loading="lazy" alt="Hire Farm Hands: they keep earning while you are away"></a></li>
         <li><a class="shot" href="assets/shots/en/03-big.png"><img src="assets/shots/en/03.jpg" width="230" height="460" loading="lazy" alt="Day turns to night: the sky follows your phone’s clock"></a></li>
         <li><a class="shot" href="assets/shots/en/04-big.png"><img src="assets/shots/en/04.jpg" width="230" height="460" loading="lazy" alt="Dress up your farm: hats, outfits, pets and decorations"></a></li>
@@ -109,7 +118,7 @@
 
   <section class="fair">
     <h2>Free, and fair about it</h2>
-    <p>Farm Capitalist is free. The ads are optional rewarded videos that you only watch when you want a boost. Optional purchases are gem packs, a one-time Starter Pack, an Event Pass and the VIP Farm Club, which lasts one month and never renews by itself. You do not need an account, and your farm is saved on your phone. Cloud save is optional.</p>
+    <p>Farm Capitalist is free. The ads are optional rewarded videos that you only watch when you want a boost. Optional purchases are gem packs, a one-time Starter Pack, No More Ads (pay once, keep it), an Event Pass and the VIP Farm Club, which lasts one month and never renews by itself. You do not need an account, and your farm is saved on your phone. Cloud save is optional.</p>
     <p class="cta-row"><a class="badge" href="https://play.google.com/store/apps/details?id=com.causality.farmcapitalist&amp;hl=en&amp;referrer=utm_source%3Dlanding_en%26utm_medium%3Dweb%26utm_campaign%3Dlaunch"><img src="assets/google-play-badge-en.png" alt="Get it on Google Play" height="64"></a></p>
   </section>
 </main>

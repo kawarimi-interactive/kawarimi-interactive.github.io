@@ -77,6 +77,13 @@ section { padding: 56px 16px; }
 .sprite { display: block; width: 72px; height: 72px; margin: 0 0 14px; image-rendering: pixelated; }
 .card h3 { margin: 0 0 10px; font: var(--h3)/1.5 var(--display); }
 .card p { margin: 0; }
+.feature { display: grid; grid-template-columns: auto 1fr; gap: 12px 32px; align-items: center; max-width: 1040px; margin: 0 auto 24px; box-sizing: border-box; }
+.card .cross { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 0; }
+.cross .sprite { margin: 0; }
+.cross .sprite:last-child { width: 144px; height: 144px; }
+.cross b { font: 20px/1 var(--display); }
+.card .new { display: inline-block; margin: 0 0 10px; padding: 5px 10px; background: #c0392b; color: #fff; font: 12px/1.4 var(--display); }
+@media (max-width: 720px) { .feature { grid-template-columns: 1fr; } .cross .sprite { width: 60px; height: 60px; } .cross .sprite:last-child { width: 108px; height: 108px; } .card .cross { gap: 8px; } }
 .strip { max-width: 1040px; margin: 36px auto 0; padding: 12px 16px; background: var(--parch-2); border: 3px solid var(--ink); text-align: center; font: var(--small)/1.8 var(--display); }
 
 .look { padding-left: 0; padding-right: 0; color: var(--cream); background:

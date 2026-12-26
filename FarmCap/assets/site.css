@@ -1,6 +1,6 @@
 /* Farm Capitalist landing page. Colours and edges follow the game: wood, parchment, gold, 3-4 px dark outlines. */
 @font-face { font-family: 'Press Start 2P'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/press-start-2p-latin.woff2') format('woff2'); }
-@font-face { font-family: 'DotGothic16'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/dotgothic16-landing.woff2?v=2') format('woff2'); }
+@font-face { font-family: 'DotGothic16'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/dotgothic16-landing.woff2?v=3') format('woff2'); }
 
 :root {
   color-scheme: light;
@@ -83,6 +83,8 @@ section { padding: 56px 16px; }
 .card .cross { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 0; }
 .cross .sprite { margin: 0; }
 .cross .sprite:last-child { width: 144px; height: 144px; }
+.feature + .feature { margin-top: -4px; }
+.cross .sprite.truck:last-child { width: 198px; height: 174px; }
 .cross b { font: 20px/1 var(--display); }
 .card .new { display: inline-block; margin: 0 0 10px; padding: 5px 10px; background: #c0392b; color: #fff; font: 12px/1.4 var(--display); }
 @media (max-width: 720px) { .feature { grid-template-columns: 1fr; } .cross .sprite { width: 60px; height: 60px; } .cross .sprite:last-child { width: 108px; height: 108px; } .card .cross { gap: 8px; } }

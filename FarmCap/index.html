@@ -26,7 +26,7 @@
     if (/^ja\b/i.test(l) && !/[?&]lang=en\b/.test(location.search)) location.replace('ja.html' + location.hash);
   } catch (e) {}
 </script>
-<link rel="stylesheet" href="assets/site.css?v=6">
+<link rel="stylesheet" href="assets/site.css?v=7">
 <script src="assets/lightbox.js" defer></script>
 </head>
 <body>
@@ -58,9 +58,16 @@
   <section class="how">
     <h2>How it plays</h2>
     <article class="card feature">
-      <p class="cross" role="img" aria-label="Watermelon plus cow equals Cowmelon"><img class="sprite" src="assets/icons/watermelon.png" width="72" height="72" alt=""><b>+</b><img class="sprite" src="assets/icons/cow.png" width="72" height="72" alt=""><b>=</b><img class="sprite" src="assets/icons/cowmelon.png" width="144" height="144" alt=""></p>
+      <p class="cross" role="img" aria-label="A red truck with two hybrids on it, and a bee"><img class="sprite truck" src="assets/icons/truck.png" width="198" height="174" alt=""></p>
       <div>
         <p class="new">New</p>
+        <h3>The Harvest Crate: a mini game</h3>
+        <p>Drop crops into the crate, merge two of a kind and send a bee to cross two different ones. Fill three trucks with the hybrids they order, and bring home pollen that makes your Greenhouse grow faster.</p>
+      </div>
+    </article>
+    <article class="card feature">
+      <p class="cross" role="img" aria-label="Watermelon plus cow equals Cowmelon"><img class="sprite" src="assets/icons/watermelon.png" width="72" height="72" alt=""><b>+</b><img class="sprite" src="assets/icons/cow.png" width="72" height="72" alt=""><b>=</b><img class="sprite" src="assets/icons/cowmelon.png" width="144" height="144" alt=""></p>
+      <div>
         <h3>The Greenhouse: cross your crops</h3>
         <p>Put a watermelon and a cow in the Greenhouse and you get a Cowmelon. Corn and a chicken? Popcorn Chicken. There are 25 hybrids to find, and every one you plant changes how that crop works.</p>
       </div>
@@ -104,15 +111,16 @@
     <h2>Take a look</h2>
     <p class="hint">Click or tap a screenshot to see it larger.</p>
     <ul class="shots" tabindex="0" role="group" aria-label="Screenshots of the game. Scroll sideways to see more." data-close="Close" data-prev="Previous screenshot" data-next="Next screenshot">
-        <li><a class="shot" href="assets/shots/en/01-big.png?v=2"><img src="assets/shots/en/01.jpg?v=2" width="230" height="409" loading="lazy" alt="Grow a farm empire! The farmer cheering in a top hat, with crops to buy below"></a></li>
-        <li><a class="shot" href="assets/shots/en/09-big.png?v=2"><img src="assets/shots/en/09.jpg?v=2" width="230" height="409" loading="lazy" alt="Cross a melon with a cow: a watermelon plus a cow makes a Cowmelon, above the Seed Book with 25 hybrids to find"></a></li>
-        <li><a class="shot" href="assets/shots/en/02-big.png?v=2"><img src="assets/shots/en/02.jpg?v=2" width="230" height="409" loading="lazy" alt="Hire Farm Hands: they keep earning while you are away"></a></li>
-        <li><a class="shot" href="assets/shots/en/03-big.png?v=2"><img src="assets/shots/en/03.jpg?v=2" width="230" height="409" loading="lazy" alt="Day turns to night: the sky follows your phone’s clock"></a></li>
-        <li><a class="shot" href="assets/shots/en/04-big.png?v=2"><img src="assets/shots/en/04.jpg?v=2" width="230" height="409" loading="lazy" alt="Dress up your farm: hats, outfits, pets and decorations"></a></li>
-        <li><a class="shot" href="assets/shots/en/05-big.png?v=2"><img src="assets/shots/en/05.jpg?v=2" width="230" height="409" loading="lazy" alt="Upgrade everything: make every crop earn more"></a></li>
-        <li><a class="shot" href="assets/shots/en/06-big.png?v=2"><img src="assets/shots/en/06.jpg?v=2" width="230" height="409" loading="lazy" alt="Ship the harvest: Golden Seeds boost every season"></a></li>
-        <li><a class="shot" href="assets/shots/en/07-big.png?v=2"><img src="assets/shots/en/07.jpg?v=2" width="230" height="409" loading="lazy" alt="Top Farmers: race other farms every week"></a></li>
-        <li><a class="shot" href="assets/shots/en/08-big.png?v=2"><img src="assets/shots/en/08.jpg?v=2" width="230" height="409" loading="lazy" alt="Missions and gifts: daily gifts, goals and chests"></a></li>
+        <li><a class="shot" href="assets/shots/en/01-big.png?v=5"><img src="assets/shots/en/01.jpg?v=5" width="230" height="409" loading="lazy" alt="Grow a farm empire! The farmer cheering in a top hat, with crops to buy below"></a></li>
+        <li><a class="shot" href="assets/shots/en/10-big.png?v=5"><img src="assets/shots/en/10.jpg?v=5" width="230" height="409" loading="lazy" alt="Merge crops, fill trucks! The Harvest Crate, with a bee on her way to a cow and a watermelon"></a></li>
+        <li><a class="shot" href="assets/shots/en/09-big.png?v=5"><img src="assets/shots/en/09.jpg?v=5" width="230" height="409" loading="lazy" alt="Cross a melon with a cow: a watermelon plus a cow makes a Cowmelon, above the Seed Book with 25 hybrids to find"></a></li>
+        <li><a class="shot" href="assets/shots/en/02-big.png?v=5"><img src="assets/shots/en/02.jpg?v=5" width="230" height="409" loading="lazy" alt="Hire Farm Hands: they keep earning while you are away"></a></li>
+        <li><a class="shot" href="assets/shots/en/03-big.png?v=5"><img src="assets/shots/en/03.jpg?v=5" width="230" height="409" loading="lazy" alt="Day turns to night: the sky follows your phone’s clock"></a></li>
+        <li><a class="shot" href="assets/shots/en/04-big.png?v=5"><img src="assets/shots/en/04.jpg?v=5" width="230" height="409" loading="lazy" alt="Dress up your farm: hats, outfits, pets and decorations"></a></li>
+        <li><a class="shot" href="assets/shots/en/05-big.png?v=5"><img src="assets/shots/en/05.jpg?v=5" width="230" height="409" loading="lazy" alt="Upgrade everything: make every crop earn more"></a></li>
+        <li><a class="shot" href="assets/shots/en/06-big.png?v=5"><img src="assets/shots/en/06.jpg?v=5" width="230" height="409" loading="lazy" alt="Ship the harvest: Golden Seeds boost every season"></a></li>
+        <li><a class="shot" href="assets/shots/en/07-big.png?v=5"><img src="assets/shots/en/07.jpg?v=5" width="230" height="409" loading="lazy" alt="Top Farmers: race other farms every week"></a></li>
+        <li><a class="shot" href="assets/shots/en/08-big.png?v=5"><img src="assets/shots/en/08.jpg?v=5" width="230" height="409" loading="lazy" alt="Missions and gifts: daily gifts, goals and chests"></a></li>
     </ul>
   </section>
 

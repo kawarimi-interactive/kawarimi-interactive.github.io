@@ -1,6 +1,6 @@
-/* Farm Capitalist landing page. Colours and edges follow the game: wood, parchment, gold, 3-4 px dark outlines. */
+/* Farm Capitalist landing page. Colours, frames, wood and paper are the ones of the game (1.7.0): round pixel corners, no black edges. */
 @font-face { font-family: 'Press Start 2P'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/press-start-2p-latin.woff2') format('woff2'); }
-@font-face { font-family: 'DotGothic16'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/dotgothic16-landing.woff2?v=4') format('woff2'); }
+@font-face { font-family: 'DotGothic16'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/dotgothic16-landing.woff2?v=5') format('woff2'); }
 
 :root {
   color-scheme: light;
@@ -185,3 +185,62 @@ footer a { color: var(--gold); }
 .social a{display:inline-flex;align-items:center;gap:6px;font-weight:700}
 .social svg{flex:none}
 @media (max-width:600px){.social .lbl{flex-basis:100%;text-align:center}}
+
+/* ---- The look of 1.7.0. One art pixel is 3 px here (2 in the game). ---- */
+:root {
+  --edge: #6b3d1c; --edge-wood: #43250f; --edge-gold: #9a560a;
+  --r: polygon(0 9px, 3px 9px, 3px 3px, 9px 3px, 9px 0, calc(100% - 9px) 0, calc(100% - 9px) 3px, calc(100% - 3px) 3px, calc(100% - 3px) 9px, 100% 9px, 100% calc(100% - 9px), calc(100% - 3px) calc(100% - 9px), calc(100% - 3px) calc(100% - 3px), calc(100% - 9px) calc(100% - 3px), calc(100% - 9px) 100%, 9px 100%, 9px calc(100% - 3px), 3px calc(100% - 3px), 3px calc(100% - 9px), 0 calc(100% - 9px));
+  --paper: url('icons/paper.png');
+}
+.top { background: #6b4423 url('icons/planks.png') 0 0 / 192px auto; image-rendering: pixelated; border-bottom: 4px solid var(--edge-wood); }
+.brand img { border: 0; border-radius: 9px; }
+.lang, .eyebrow, .strip { border: 5px solid transparent; border-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMBAMAAACkW0HUAAAAMFBMVEUAAABrPRzcwIr/++oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmqBkzAAAAEHRSTlMA////AAAAAAAAAAAAAAAAAByypgAAADdJREFUeNp9zDEBgDAQBLBcMfBQA8UB/s0gARRQBnambImUeSfb8JxysJQOewP+kEGrZC3zype9anUI2htYLmIAAAAASUVORK5CYII=') 4 / 12px stretch; background: #fbf1d0; clip-path: var(--r); }
+.lang { padding: 10px 12px; }
+.lang:hover { background: #ffe58a; }
+
+/* The hero is the game's own farm */
+.hero { background: #3f78d0; }
+.hero::before { content: ''; position: absolute; inset: 0; background: url('scene.png') 50% 100% / max(100%, 1232px) auto no-repeat, linear-gradient(#3e75cc 0 100%); image-rendering: pixelated; }
+.hero > * { position: relative; }
+.grass { display: none; }
+.hero-in { padding-bottom: 220px; }
+.hero .note { text-wrap: balance; }
+h1, .tagline { --ink: #43250f; }
+.lead { border: 5px solid transparent; border-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMBAMAAACkW0HUAAAAMFBMVEUAAACaazjcwIr/++oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACMcEiFAAAAEHRSTlMA////AAAAAAAAAAAAAAAAAByypgAAADdJREFUeNp9zDEBgDAQBLBcMfBQA8UB/s0gARRQBnambImUeSfb8JxysJQOewP+kEGrZC3zype9anUI2htYLmIAAAAASUVORK5CYII=') 4 / 12px stretch; background: #fbf1d0; clip-path: var(--r); padding: 16px 18px; }
+.hero .note { display: inline-block; margin-top: 20px; padding: 8px 12px; background: #fbf1d0; border: 5px solid transparent; border-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMBAMAAACkW0HUAAAAMFBMVEUAAABrPRzcwIr/++oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmqBkzAAAAEHRSTlMA////AAAAAAAAAAAAAAAAAByypgAAADdJREFUeNp9zDEBgDAQBLBcMfBQA8UB/s0gARRQBnambImUeSfb8JxysJQOewP+kEGrZC3zype9anUI2htYLmIAAAAASUVORK5CYII=') 4 / 12px stretch; clip-path: var(--r); }
+.screen { background: #6b4423 url('icons/planks.png') 0 0 / 192px auto; border: 4px solid var(--edge-wood); padding: 12px; border-radius: 16px; box-shadow: none; }
+.screen video { border-radius: 6px; }
+.cta { min-height: 66px; padding: 14px 24px 18px; border: 5px solid transparent; border-bottom-width: 9px; border-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAOBAMAAADpk+DfAAAAMFBMVEWaVgr2vzX/11zPhhIAAAD/9sQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADDoWrYAAAAEHRSTlP/////AP8AAAAAAAAAAAAAF1YY2wAAAFFJREFUeNpVyL0Jg2AUAMD7nm8AJwjiHoKIbcpsmgHSWAoWDuAe/qVJk+rgqvGxySGP6WV/p+esUqLBFcCPUmrc/xkBTWpxRgdrWDhldh/ZfwEJQA4iIPWAbwAAAABJRU5ErkJggg==') 4 4 6 4 fill / 12px 12px 18px 12px stretch; background: linear-gradient(#ffd75c 50%, #f6bf35 50%) padding-box; box-shadow: none; }
+a.cta:hover { background: linear-gradient(#ffd75c 50%, #f6bf35 50%) padding-box; filter: brightness(1.06); }
+a.cta:active { transform: translateY(3px); box-shadow: none; }
+
+.how, .fair { background: #f0dca6 var(--paper) 0 0 / 256px auto; image-rendering: pixelated; }
+.about { background: #fbf1d0; }
+.card, .facts, .downloads a { border: 6px solid transparent; border-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMBAMAAACkW0HUAAAAMFBMVEUAAACaazjcwIr/++oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACMcEiFAAAAEHRSTlMA////AAAAAAAAAAAAAAAAAByypgAAADdJREFUeNp9zDEBgDAQBLBcMfBQA8UB/s0gARRQBnambImUeSfb8JxysJQOewP+kEGrZC3zype9anUI2htYLmIAAAAASUVORK5CYII=') 4 / 12px stretch; background: #fbf1d0; clip-path: var(--r); box-shadow: none; }
+.downloads a:hover { background: #fff7dc; }
+.card h3, .facts dt, .downloads b, h2 { color: #43250f; }
+.look h2 { color: var(--cream); }
+.feature + .feature { margin-top: 0; }
+.feature { grid-template-columns: 356px 1fr; }
+.cross .sprite:last-child { width: 120px; height: 120px; }
+.cross .sprite.arrow { width: 33px; height: 27px; }
+.cross .sprite.mystery:last-child { width: 200px; height: 175px; }
+.card .new { padding: 6px 10px 5px; background: #d8402f; border-radius: 5px; box-shadow: inset 0 -3px 0 #a82a20; }
+.strip { background: #f7e3ae; }
+.downloads .tile { border: 0; border-radius: 8px; }
+
+.look { background: #523720 url('icons/planks.png') 0 0 / 288px auto; image-rendering: pixelated; box-shadow: inset 0 4px 0 var(--edge-wood), inset 0 -4px 0 var(--edge-wood); }
+.look h2 { text-shadow: 2px 2px 0 var(--edge-wood); }
+.hint { color: #ffeec0; }
+.shots img { border: 4px solid var(--edge-wood); border-radius: 14px; box-shadow: none; image-rendering: auto; }
+.shots a.shot:hover img { border-color: var(--gold); }
+.after { color: #ffeec0; }
+.lb-fig img { border: 0; border-radius: 12px; box-shadow: none; }
+.lb button { border: 5px solid transparent; border-bottom-width: 9px; border-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAOBAMAAADpk+DfAAAAMFBMVEWleD/v2aT46cLPq24AAAD//fIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC3aaLKAAAAEHRSTlP/////AP8AAAAAAAAAAAAAF1YY2wAAAFFJREFUeNpVyL0Jg2AUAMD7nm8AJwjiHoKIbcpsmgHSWAoWDuAe/qVJk+rgqvGxySGP6WV/p+esUqLBFcCPUmrc/xkBTWpxRgdrWDhldh/ZfwEJQA4iIPWAbwAAAABJRU5ErkJggg==') 4 4 6 4 fill / 12px 12px 18px 12px stretch; background: none; box-shadow: none; padding: 0; }
+.lb button:hover { background: none; filter: brightness(1.08); }
+.lb button:active { box-shadow: none; }
+footer { border-top: 0; }
+
+@media (max-width: 720px) { .feature { grid-template-columns: 1fr; } .cross .sprite { width: 48px; height: 48px; } .cross .sprite:last-child { width: 96px; height: 96px; } .cross .sprite.arrow { width: 22px; height: 18px; } .cross .sprite.truck:last-child { width: 198px; height: 174px; } .cross .sprite.mystery:last-child { width: 160px; height: 140px; } .hero-in { padding-bottom: 170px; } }
+@media (min-width: 860px) { .hero .note { max-width: 21.5rem; } }
+.prose h3 { text-align: left; }

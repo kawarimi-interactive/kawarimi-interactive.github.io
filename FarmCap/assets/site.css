@@ -244,3 +244,10 @@ footer { border-top: 0; }
 @media (max-width: 720px) { .feature { grid-template-columns: 1fr; } .cross .sprite { width: 48px; height: 48px; } .cross .sprite:last-child { width: 96px; height: 96px; } .cross .sprite.arrow { width: 22px; height: 18px; } .cross .sprite.truck:last-child { width: 198px; height: 174px; } .cross .sprite.mystery:last-child { width: 160px; height: 140px; } .hero-in { padding-bottom: 170px; } }
 @media (min-width: 860px) { .hero .note { max-width: 21.5rem; } }
 .prose h3 { text-align: left; }
+/* Three short facts: one line with dots between them where it fits, else one under the other without dots. */
+.hero .note.facts { display: inline-flex; flex-direction: column; max-width: none; }
+.facts span { white-space: nowrap; }
+@media (min-width: 620px) and (max-width: 859px), (min-width: 1100px) {
+  .hero .note.facts { flex-direction: row; }
+  .facts span + span::before { content: '·'; margin: 0 0.7em; }
+}
